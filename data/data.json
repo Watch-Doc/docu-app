@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-27 08:29",
+"versie": "2026-12-27 08:30",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -446,29 +446,6 @@
 "taal_en": "English"
 },
 {
-"id": "PUSouBbcQTo",
-"titel": "No Other Land",
-"jaar": 2024,
-"lijst": "docu",
-"genre": "politiek/maatschappij",
-"onderwerp": "Westoever / Masafer Yatta",
-"beschrijving": "Basel Adra filmt al jaren hoe het Israëlische leger huizen in Masafer Yatta sloopt om er een oefenterrein te maken. De Israëlische journalist Yuval Abraham sluit zich bij hem aan, en tussen hen groeit een vriendschap met grote ongelijkheid. De film werd gemaakt door een Palestijns-Israëlisch collectief en won de Oscar voor beste documentaire. Ingetogen en tegelijk verpletterend.",
-"duur": 93,
-"imdb": 8.2,
-"rt": 100,
-"taal": "Arabisch/Hebreeuws; automatische Engelse ondertiteling",
-"streaming": "Sooner; Huur/koop: Apple TV (huur/koop), Pathé Thuis (huur/koop), Amazon Video (huur/koop), Picl (huur)",
-"onderwerpen": [
-"politiek",
-"maatschappij"
-],
-"kort": "Een Palestijnse activist en een Israëlische journalist documenteren samen de sloop van dorpen op de Westoever. Oscarwinnaar en een gedeelde aanklacht.",
-"kort_en": "A Palestinian activist and an Israeli journalist together document the demolition of villages in the West Bank. An Oscar winner and a joint indictment.",
-"beschrijving_en": "For years Basel Adra has filmed the Israeli army demolishing homes in Masafer Yatta to create a training zone. Israeli journalist Yuval Abraham joins him, and a friendship marked by deep inequality grows between them. Made by a Palestinian-Israeli collective, the film won the Oscar for best documentary. Understated and devastating at the same time.",
-"onderwerp_en": "West Bank / Masafer Yatta",
-"taal_en": "Arabic and Hebrew; automatic English subtitles"
-},
-{
 "id": "OrptHs4BFl8",
 "titel": "Koyaanisqatsi",
 "jaar": 1982,
@@ -829,7 +806,7 @@
 "taal_en": "English; automatic English subtitles"
 },
 {
-"id": "S-XP79o8gqQ",
+"id": "7AYfckPkJgQ",
 "titel": "Cowspiracy: The Sustainability Secret",
 "jaar": 2014,
 "lijst": "docu",
@@ -9023,15 +9000,15 @@
 "beschrijving": "De journalisten van Democratic Voice of Burma filmen met kleine camera's terwijl de militaire junta journalistiek verbiedt. Als monniken in Rangoon de straat op gaan, leggen zij de protesten en het harde optreden van het leger vast. Anders Østergaard combineert hun echte beelden met nagespeelde scènes rond 'Joshua', de coördinator van het netwerk. De film werd genomineerd voor een Oscar en staat op het kanaal van DVB zelf.",
 "duur": 89,
 "taal": "Engels en Birmees",
+"onderwerpen": [
+"politiek",
+"maatschappij"
+],
 "kort": "Undercover videojournalisten smokkelen in 2007 beelden van de opstand van boeddhistische monniken in Birma naar buiten.",
 "kort_en": "In 2007 undercover video journalists smuggle footage of the Buddhist monks' uprising in Burma out of the country.",
 "beschrijving_en": "The journalists of Democratic Voice of Burma film with small cameras while the military junta bans journalism. When monks take to the streets of Rangoon, they record the protests and the army's harsh crackdown. Anders Østergaard combines their real footage with re-enacted scenes around 'Joshua', the network's coordinator. The film was nominated for an Oscar and is on DVB's own channel.",
 "onderwerp_en": "The Saffron Revolution in Burma",
-"taal_en": "English and Burmese",
-"onderwerpen": [
-"politiek",
-"maatschappij"
-]
+"taal_en": "English and Burmese"
 },
 {
 "id": "Ix79QB_-Z4k",
@@ -9043,14 +9020,14 @@
 "beschrijving": "Yu woont op het platteland van Hubei, in een gearrangeerd huwelijk waar ze al jaren uit wil. Als haar gedicht online viraal gaat, wordt ze overspoeld door media en lezingen. Regisseur Fan Jian volgt hoe het succes haar de moed geeft om te scheiden, terwijl haar moeder ziek wordt. De film won de hoofdprijs op IDFA. Deze upload heeft Engelse ondertitels.",
 "duur": 85,
 "taal": "Chinees (Engelse ondertitels)",
+"onderwerpen": [
+"kunst"
+],
 "kort": "Yu Xiuhua, een boerenvrouw met een hersenverlamming, wordt in 2015 ineens de bekendste dichteres van China.",
 "kort_en": "Yu Xiuhua, a farm woman with cerebral palsy, suddenly becomes China's best-known poet in 2015.",
 "beschrijving_en": "Yu lives in rural Hubei, in an arranged marriage she has wanted to leave for years. When her poem goes viral online, she is swamped by media and readings. Director Fan Jian follows how success gives her the courage to divorce, while her mother falls ill. The film won the main award at IDFA. This upload has English subtitles.",
 "onderwerp_en": "Poet Yu Xiuhua",
-"taal_en": "Chinese (English subtitles)",
-"onderwerpen": [
-"kunst"
-]
+"taal_en": "Chinese (English subtitles)"
 },
 {
 "id": "MH0MwqO1zEA",
@@ -9062,15 +9039,15 @@
 "beschrijving": "Ellsberg hielp de oorlog plannen, maar raakte ervan overtuigd dat die op decennia aan leugens was gebouwd. De film vertelt hoe hij de Pentagon Papers kopieerde en hoe de regering-Nixon de kranten probeerde te stoppen. Ellsberg vertelt zelf, samen met zijn vrouw en betrokken journalisten, en je hoort opnames van Nixon. De film was genomineerd voor een Oscar.",
 "duur": 91,
 "taal": "Engels",
+"onderwerpen": [
+"politiek",
+"geschiedenis"
+],
 "kort": "In 1971 lekt Pentagon-insider Daniel Ellsberg 7.000 pagina's geheime documenten over de Vietnamoorlog aan The New York Times.",
 "kort_en": "In 1971 Pentagon insider Daniel Ellsberg leaks 7,000 pages of secret documents about the Vietnam War to The New York Times.",
 "beschrijving_en": "Ellsberg helped plan the war, but became convinced it was built on decades of lies. The film tells how he copied the Pentagon Papers and how the Nixon administration tried to stop the newspapers. Ellsberg tells the story himself, along with his wife and the journalists involved, and you hear Nixon's tapes. The film was nominated for an Oscar.",
 "onderwerp_en": "Daniel Ellsberg and the Pentagon Papers",
-"taal_en": "English",
-"onderwerpen": [
-"politiek",
-"geschiedenis"
-]
+"taal_en": "English"
 },
 {
 "id": "kbkKITF_7SE",
@@ -9082,14 +9059,14 @@
 "beschrijving": "De camera kijkt in strakke, symmetrische shots naar kuikens op lopende banden, varkens in een slachthuis, tomaten in eindeloze kassen en sproeivliegtuigen boven de velden. Er is geen verteller en geen muziek; de arbeiders eten tussendoor zwijgend hun lunch. Zo wordt de schaal van de voedselindustrie vanzelf duidelijk. Sommige beelden zijn hard, maar nooit sensationeel.",
 "duur": 96,
 "taal": "Zonder gesproken tekst",
+"onderwerpen": [
+"maatschappij"
+],
 "kort": "Nikolaus Geyrhalter laat zonder commentaar zien hoe ons voedsel in Europese fabrieken, kassen en slachterijen wordt gemaakt.",
 "kort_en": "Without commentary, Nikolaus Geyrhalter shows how our food is made in European factories, greenhouses and slaughterhouses.",
 "beschrijving_en": "The camera watches in tight, symmetrical shots as chicks travel down conveyor belts, pigs pass through a slaughterhouse, tomatoes grow in endless greenhouses and crop sprayers fly over the fields. There is no narrator and no music; the workers silently eat their lunch in between. The scale of the food industry becomes clear on its own. Some images are harsh, but never sensational.",
 "onderwerp_en": "Industrial food production",
-"taal_en": "No dialogue",
-"onderwerpen": [
-"maatschappij"
-]
+"taal_en": "No dialogue"
 },
 {
 "id": "nIhJFwaJEFU",
@@ -9101,14 +9078,14 @@
 "beschrijving": "James was in de jaren tachtig mentor van de verwaarloosde Stevie in het landelijke Illinois. Tien jaar later keert hij met een camera terug en wordt Stevie opgepakt voor een ernstig misdrijf. De film volgt hem, zijn familie en zijn vriendin over meerdere jaren, en James twijfelt steeds hardop over zijn eigen rol. Het is een ongemakkelijk en eerlijk portret van armoede, misbruik en schuld. De film staat in twee delen op YouTube.",
 "duur": 67,
 "taal": "Engels",
+"onderwerpen": [
+"truecrime"
+],
 "kort": "Steve James zoekt Stevie Fielding op, de jongen die hij jaren eerder als 'grote broer' begeleidde, en ziet hoe zijn leven ontspoort.",
 "kort_en": "Steve James looks up Stevie Fielding, the boy he once mentored as a 'big brother', and watches his life fall apart.",
 "beschrijving_en": "In the 1980s James mentored the neglected Stevie in rural Illinois. Ten years later he returns with a camera, and Stevie is arrested for a serious crime. The film follows him, his family and his girlfriend over several years, and James keeps questioning his own role out loud. It is an uncomfortable and honest portrait of poverty, abuse and guilt. The film is on YouTube in two parts.",
 "onderwerp_en": "Stevie Fielding",
-"taal_en": "English",
-"onderwerpen": [
-"truecrime"
-]
+"taal_en": "English"
 },
 {
 "id": "9mGSeVe9kts",
@@ -9120,14 +9097,14 @@
 "beschrijving": "James was in de jaren tachtig mentor van de verwaarloosde Stevie in het landelijke Illinois. Tien jaar later keert hij met een camera terug en wordt Stevie opgepakt voor een ernstig misdrijf. De film volgt hem, zijn familie en zijn vriendin over meerdere jaren, en James twijfelt steeds hardop over zijn eigen rol. Het is een ongemakkelijk en eerlijk portret van armoede, misbruik en schuld. De film staat in twee delen op YouTube.",
 "duur": 74,
 "taal": "Engels",
+"onderwerpen": [
+"truecrime"
+],
 "kort": "Steve James zoekt Stevie Fielding op, de jongen die hij jaren eerder als 'grote broer' begeleidde, en ziet hoe zijn leven ontspoort.",
 "kort_en": "Steve James looks up Stevie Fielding, the boy he once mentored as a 'big brother', and watches his life fall apart.",
 "beschrijving_en": "In the 1980s James mentored the neglected Stevie in rural Illinois. Ten years later he returns with a camera, and Stevie is arrested for a serious crime. The film follows him, his family and his girlfriend over several years, and James keeps questioning his own role out loud. It is an uncomfortable and honest portrait of poverty, abuse and guilt. The film is on YouTube in two parts.",
 "onderwerp_en": "Stevie Fielding",
-"taal_en": "English",
-"onderwerpen": [
-"truecrime"
-]
+"taal_en": "English"
 },
 {
 "id": "nobWdWHSAHg",
@@ -9139,14 +9116,14 @@
 "beschrijving": "Fáver, zelf een Argentijn in Barcelona, praat met mannen en vrouwen die na de staatsgreep van 1976 hun land moesten verlaten. Ze vertellen over vrienden die verdwenen, over het opbouwen van een nieuw leven en over de vraag of je ooit nog terug kunt. De film won in 1994 de hoofdprijs op IDFA. Hij is in het Spaans, met Spaanse ondertitels, en staat op het kanaal van de regisseur.",
 "duur": 76,
 "taal": "Spaans (Spaanse ondertitels)",
+"onderwerpen": [
+"politiek"
+],
 "kort": "Héctor Fáver laat Argentijnen die tijdens de militaire dictatuur naar Spanje vluchtten vertellen over ballingschap en heimwee.",
 "kort_en": "Héctor Fáver lets Argentines who fled to Spain during the military dictatorship talk about exile and homesickness.",
 "beschrijving_en": "Fáver, himself an Argentine in Barcelona, talks to men and women who had to leave their country after the 1976 coup. They talk about friends who disappeared, about building a new life and about whether you can ever go back. The film won the main award at IDFA in 1994. It is in Spanish, with Spanish subtitles, and is on the director's own channel.",
 "onderwerp_en": "Argentine exiles",
-"taal_en": "Spanish (Spanish subtitles)",
-"onderwerpen": [
-"politiek"
-]
+"taal_en": "Spanish (Spanish subtitles)"
 }
 ]
 }
