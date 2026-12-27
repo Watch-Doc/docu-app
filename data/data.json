@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-26 08:29",
+"versie": "2026-12-27 08:29",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -8925,14 +8925,14 @@
 "beschrijving": "Shamira Raphaëla volgt Shabu in de Paperclip, een woonblok in Rotterdam-Zuid. Hij droomt van een carrière als muzikant, maar moet eerst zijn schuld bij oma afbetalen en laten zien dat hij te vertrouwen is. Zijn familie houdt hem streng maar liefdevol in de gaten. De film is warm en grappig, en won de prijs voor beste Nederlandse documentaire op IDFA.",
 "duur": 79,
 "taal": "Nederlands",
+"onderwerpen": [
+"maatschappij"
+],
 "kort": "De 14-jarige Shabu uit Rotterdam-Zuid heeft de auto van zijn oma in de prak gereden en moet in één zomer het geld bij elkaar krijgen.",
 "kort_en": "Fourteen-year-old Shabu from south Rotterdam has wrecked his grandmother's car and has one summer to earn the money to fix it.",
 "beschrijving_en": "Shamira Raphaëla follows Shabu in the Paperclip, a housing block in south Rotterdam. He dreams of a career as a musician, but first has to pay off his debt to his grandmother and prove he can be trusted. His family keeps a strict but loving eye on him. The film is warm and funny, and won the award for best Dutch documentary at IDFA.",
 "onderwerp_en": "A Rotterdam teenager during the summer holidays",
-"taal_en": "Dutch",
-"onderwerpen": [
-"maatschappij"
-]
+"taal_en": "Dutch"
 },
 {
 "id": "B-hhcoH1n9Y",
@@ -8944,14 +8944,14 @@
 "beschrijving": "McKinney zegt dat ze haar grote liefde Kirk Anderson uit de klauwen van de mormoonse kerk wilde redden. De Britse roddelbladen maakten er de 'Manacled Mormon'-affaire van en groeven haar verleden op. Morris laat McKinney zelf aan het woord, naast journalisten die het verhaal destijds brachten. Wat waar is, moet je als kijker zelf bepalen. Later duikt ze nog op met gekloonde pitbulls.",
 "duur": 88,
 "taal": "Engels",
+"onderwerpen": [
+"maatschappij"
+],
 "kort": "Errol Morris vertelt het bizarre verhaal van Joyce McKinney, een oud-Miss Wyoming die in 1977 een mormoonse zendeling zou hebben ontvoerd.",
 "kort_en": "Errol Morris tells the bizarre story of Joyce McKinney, a former Miss Wyoming accused of abducting a Mormon missionary in 1977.",
 "beschrijving_en": "McKinney says she wanted to rescue her great love Kirk Anderson from the clutches of the Mormon church. The British tabloids turned it into the 'Manacled Mormon' affair and dug up her past. Morris lets McKinney speak for herself, alongside journalists who covered the story at the time. What is true is up to you as a viewer to decide. Later on she turns up again with cloned pit bulls.",
 "onderwerp_en": "Joyce McKinney and the British tabloids",
-"taal_en": "English",
-"onderwerpen": [
-"maatschappij"
-]
+"taal_en": "English"
 },
 {
 "id": "2a6SLuVtiVU",
@@ -8963,15 +8963,15 @@
 "beschrijving": "In 2011 dwingen demonstranten president Moebarak tot aftreden, maar daarna begint de strijd pas. De film volgt onder anderen acteur Khalid Abdalla, de jonge Ahmed en Moslimbroeder Magdy over ruim twee jaar. Na het leger komen de Moslimbroeders aan de macht, en daarna weer het leger. De film was genomineerd voor een Oscar en laat goed zien hoe een revolutie kan vastlopen.",
 "duur": 105,
 "taal": "Arabisch en Engels",
+"onderwerpen": [
+"politiek",
+"geschiedenis"
+],
 "kort": "Jehane Noujaim volgt een groep jonge activisten op het Tahrirplein in Caïro, van de val van Moebarak tot de machtsgreep van het leger.",
 "kort_en": "Jehane Noujaim follows a group of young activists on Cairo's Tahrir Square, from the fall of Mubarak to the army's seizure of power.",
 "beschrijving_en": "In 2011 protesters force President Mubarak to step down, but that is only the start of the struggle. The film follows actor Khalid Abdalla, young Ahmed and Muslim Brother Magdy, among others, over more than two years. After the army, the Muslim Brotherhood takes power, and then the army again. The film was nominated for an Oscar and shows clearly how a revolution can stall.",
 "onderwerp_en": "The Egyptian revolution",
-"taal_en": "Arabic and English",
-"onderwerpen": [
-"politiek",
-"geschiedenis"
-]
+"taal_en": "Arabic and English"
 },
 {
 "id": "EhhimmHOurc",
@@ -8983,15 +8983,15 @@
 "beschrijving": "Coutinho wilde in 1964 het leven verfilmen van de vermoorde boerenleider João Pedro Teixeira, met boeren in de hoofdrollen. Toen het leger de macht greep, werd de ploeg opgepakt en raakte het materiaal verspreid. Twintig jaar later zoekt hij de spelers en Teixeira's weduwe Elizabeth op, die al die tijd onder een andere naam leefde. De film geldt als een van de belangrijkste Braziliaanse documentaires. Deze upload heeft Engelse ondertitels.",
 "duur": 120,
 "taal": "Portugees (Engelse ondertitels)",
+"onderwerpen": [
+"politiek",
+"geschiedenis"
+],
 "kort": "Eduardo Coutinho keert na twintig jaar terug naar Noordoost-Brazilië om een film af te maken die in 1964 door de militaire staatsgreep werd stilgelegd.",
 "kort_en": "Eduardo Coutinho returns to north-east Brazil after twenty years to finish a film that was shut down by the 1964 military coup.",
 "beschrijving_en": "In 1964 Coutinho set out to film the life of murdered peasant leader João Pedro Teixeira, with farmers in the lead roles. When the army seized power, the crew was arrested and the footage scattered. Twenty years later he tracks down the cast and Teixeira's widow Elizabeth, who had lived under another name all that time. The film is regarded as one of the most important Brazilian documentaries. This upload has English subtitles.",
 "onderwerp_en": "An interrupted film in Brazil",
-"taal_en": "Portuguese (English subtitles)",
-"onderwerpen": [
-"politiek",
-"geschiedenis"
-]
+"taal_en": "Portuguese (English subtitles)"
 },
 {
 "id": "e0Mw6jI8wQ4",
@@ -9003,14 +9003,149 @@
 "beschrijving": "Je volgt een Dolichorhynchops, een soort plesiosaurus, door de gevaren van de oude zee die toen midden over Noord-Amerika lag. Onderweg kom je haaien, reuzenschildpadden en de gevreesde mosasaurus tegen. Tussendoor laten paleontologen zien hoe ze uit fossielen afleiden hoe deze dieren leefden. De film duurt 40 minuten en is gemaakt voor grote koepelschermen.",
 "duur": 40,
 "taal": "Engels",
+"onderwerpen": [
+"natuur",
+"wetenschap"
+],
 "kort": "Deze IMAX-film van National Geographic neemt je mee naar de oceanen van 80 miljoen jaar geleden, vol enorme zeereptielen.",
 "kort_en": "This National Geographic IMAX film takes you to the oceans of 80 million years ago, full of huge marine reptiles.",
 "beschrijving_en": "You follow a Dolichorhynchops, a kind of plesiosaur, through the dangers of the ancient sea that once covered the middle of North America. Along the way you meet sharks, giant turtles and the fearsome mosasaur. In between, palaeontologists show how they work out from fossils how these animals lived. The film lasts 40 minutes and was made for giant dome screens.",
 "onderwerp_en": "Marine reptiles from the age of the dinosaurs",
+"taal_en": "English"
+},
+{
+"id": "MLo5CRlf_6w",
+"titel": "Burma VJ: Reporting from a Closed Country",
+"jaar": 2008,
+"lijst": "docu",
+"genre": "politiek/maatschappij",
+"onderwerp": "De Saffraanrevolutie in Birma",
+"beschrijving": "De journalisten van Democratic Voice of Burma filmen met kleine camera's terwijl de militaire junta journalistiek verbiedt. Als monniken in Rangoon de straat op gaan, leggen zij de protesten en het harde optreden van het leger vast. Anders Østergaard combineert hun echte beelden met nagespeelde scènes rond 'Joshua', de coördinator van het netwerk. De film werd genomineerd voor een Oscar en staat op het kanaal van DVB zelf.",
+"duur": 89,
+"taal": "Engels en Birmees",
+"kort": "Undercover videojournalisten smokkelen in 2007 beelden van de opstand van boeddhistische monniken in Birma naar buiten.",
+"kort_en": "In 2007 undercover video journalists smuggle footage of the Buddhist monks' uprising in Burma out of the country.",
+"beschrijving_en": "The journalists of Democratic Voice of Burma film with small cameras while the military junta bans journalism. When monks take to the streets of Rangoon, they record the protests and the army's harsh crackdown. Anders Østergaard combines their real footage with re-enacted scenes around 'Joshua', the network's coordinator. The film was nominated for an Oscar and is on DVB's own channel.",
+"onderwerp_en": "The Saffron Revolution in Burma",
+"taal_en": "English and Burmese",
+"onderwerpen": [
+"politiek",
+"maatschappij"
+]
+},
+{
+"id": "Ix79QB_-Z4k",
+"titel": "Still Tomorrow",
+"jaar": 2016,
+"lijst": "docu",
+"genre": "kunst/mensen",
+"onderwerp": "Dichteres Yu Xiuhua",
+"beschrijving": "Yu woont op het platteland van Hubei, in een gearrangeerd huwelijk waar ze al jaren uit wil. Als haar gedicht online viraal gaat, wordt ze overspoeld door media en lezingen. Regisseur Fan Jian volgt hoe het succes haar de moed geeft om te scheiden, terwijl haar moeder ziek wordt. De film won de hoofdprijs op IDFA. Deze upload heeft Engelse ondertitels.",
+"duur": 85,
+"taal": "Chinees (Engelse ondertitels)",
+"kort": "Yu Xiuhua, een boerenvrouw met een hersenverlamming, wordt in 2015 ineens de bekendste dichteres van China.",
+"kort_en": "Yu Xiuhua, a farm woman with cerebral palsy, suddenly becomes China's best-known poet in 2015.",
+"beschrijving_en": "Yu lives in rural Hubei, in an arranged marriage she has wanted to leave for years. When her poem goes viral online, she is swamped by media and readings. Director Fan Jian follows how success gives her the courage to divorce, while her mother falls ill. The film won the main award at IDFA. This upload has English subtitles.",
+"onderwerp_en": "Poet Yu Xiuhua",
+"taal_en": "Chinese (English subtitles)",
+"onderwerpen": [
+"kunst"
+]
+},
+{
+"id": "MH0MwqO1zEA",
+"titel": "The Most Dangerous Man in America",
+"jaar": 2009,
+"lijst": "docu",
+"genre": "politiek/geschiedenis",
+"onderwerp": "Daniel Ellsberg en de Pentagon Papers",
+"beschrijving": "Ellsberg hielp de oorlog plannen, maar raakte ervan overtuigd dat die op decennia aan leugens was gebouwd. De film vertelt hoe hij de Pentagon Papers kopieerde en hoe de regering-Nixon de kranten probeerde te stoppen. Ellsberg vertelt zelf, samen met zijn vrouw en betrokken journalisten, en je hoort opnames van Nixon. De film was genomineerd voor een Oscar.",
+"duur": 91,
+"taal": "Engels",
+"kort": "In 1971 lekt Pentagon-insider Daniel Ellsberg 7.000 pagina's geheime documenten over de Vietnamoorlog aan The New York Times.",
+"kort_en": "In 1971 Pentagon insider Daniel Ellsberg leaks 7,000 pages of secret documents about the Vietnam War to The New York Times.",
+"beschrijving_en": "Ellsberg helped plan the war, but became convinced it was built on decades of lies. The film tells how he copied the Pentagon Papers and how the Nixon administration tried to stop the newspapers. Ellsberg tells the story himself, along with his wife and the journalists involved, and you hear Nixon's tapes. The film was nominated for an Oscar.",
+"onderwerp_en": "Daniel Ellsberg and the Pentagon Papers",
 "taal_en": "English",
 "onderwerpen": [
-"natuur",
-"wetenschap"
+"politiek",
+"geschiedenis"
+]
+},
+{
+"id": "kbkKITF_7SE",
+"titel": "Our Daily Bread",
+"jaar": 2005,
+"lijst": "docu",
+"genre": "maatschappij/eten",
+"onderwerp": "De industriële voedselproductie",
+"beschrijving": "De camera kijkt in strakke, symmetrische shots naar kuikens op lopende banden, varkens in een slachthuis, tomaten in eindeloze kassen en sproeivliegtuigen boven de velden. Er is geen verteller en geen muziek; de arbeiders eten tussendoor zwijgend hun lunch. Zo wordt de schaal van de voedselindustrie vanzelf duidelijk. Sommige beelden zijn hard, maar nooit sensationeel.",
+"duur": 96,
+"taal": "Zonder gesproken tekst",
+"kort": "Nikolaus Geyrhalter laat zonder commentaar zien hoe ons voedsel in Europese fabrieken, kassen en slachterijen wordt gemaakt.",
+"kort_en": "Without commentary, Nikolaus Geyrhalter shows how our food is made in European factories, greenhouses and slaughterhouses.",
+"beschrijving_en": "The camera watches in tight, symmetrical shots as chicks travel down conveyor belts, pigs pass through a slaughterhouse, tomatoes grow in endless greenhouses and crop sprayers fly over the fields. There is no narrator and no music; the workers silently eat their lunch in between. The scale of the food industry becomes clear on its own. Some images are harsh, but never sensational.",
+"onderwerp_en": "Industrial food production",
+"taal_en": "No dialogue",
+"onderwerpen": [
+"maatschappij"
+]
+},
+{
+"id": "nIhJFwaJEFU",
+"titel": "Stevie (1/2)",
+"jaar": 2002,
+"lijst": "docu",
+"genre": "mensen/true crime",
+"onderwerp": "Stevie Fielding",
+"beschrijving": "James was in de jaren tachtig mentor van de verwaarloosde Stevie in het landelijke Illinois. Tien jaar later keert hij met een camera terug en wordt Stevie opgepakt voor een ernstig misdrijf. De film volgt hem, zijn familie en zijn vriendin over meerdere jaren, en James twijfelt steeds hardop over zijn eigen rol. Het is een ongemakkelijk en eerlijk portret van armoede, misbruik en schuld. De film staat in twee delen op YouTube.",
+"duur": 67,
+"taal": "Engels",
+"kort": "Steve James zoekt Stevie Fielding op, de jongen die hij jaren eerder als 'grote broer' begeleidde, en ziet hoe zijn leven ontspoort.",
+"kort_en": "Steve James looks up Stevie Fielding, the boy he once mentored as a 'big brother', and watches his life fall apart.",
+"beschrijving_en": "In the 1980s James mentored the neglected Stevie in rural Illinois. Ten years later he returns with a camera, and Stevie is arrested for a serious crime. The film follows him, his family and his girlfriend over several years, and James keeps questioning his own role out loud. It is an uncomfortable and honest portrait of poverty, abuse and guilt. The film is on YouTube in two parts.",
+"onderwerp_en": "Stevie Fielding",
+"taal_en": "English",
+"onderwerpen": [
+"truecrime"
+]
+},
+{
+"id": "9mGSeVe9kts",
+"titel": "Stevie (2/2)",
+"jaar": 2002,
+"lijst": "docu",
+"genre": "mensen/true crime",
+"onderwerp": "Stevie Fielding",
+"beschrijving": "James was in de jaren tachtig mentor van de verwaarloosde Stevie in het landelijke Illinois. Tien jaar later keert hij met een camera terug en wordt Stevie opgepakt voor een ernstig misdrijf. De film volgt hem, zijn familie en zijn vriendin over meerdere jaren, en James twijfelt steeds hardop over zijn eigen rol. Het is een ongemakkelijk en eerlijk portret van armoede, misbruik en schuld. De film staat in twee delen op YouTube.",
+"duur": 74,
+"taal": "Engels",
+"kort": "Steve James zoekt Stevie Fielding op, de jongen die hij jaren eerder als 'grote broer' begeleidde, en ziet hoe zijn leven ontspoort.",
+"kort_en": "Steve James looks up Stevie Fielding, the boy he once mentored as a 'big brother', and watches his life fall apart.",
+"beschrijving_en": "In the 1980s James mentored the neglected Stevie in rural Illinois. Ten years later he returns with a camera, and Stevie is arrested for a serious crime. The film follows him, his family and his girlfriend over several years, and James keeps questioning his own role out loud. It is an uncomfortable and honest portrait of poverty, abuse and guilt. The film is on YouTube in two parts.",
+"onderwerp_en": "Stevie Fielding",
+"taal_en": "English",
+"onderwerpen": [
+"truecrime"
+]
+},
+{
+"id": "nobWdWHSAHg",
+"titel": "La memoria del agua",
+"jaar": 1992,
+"lijst": "docu",
+"genre": "politiek/mensen",
+"onderwerp": "Argentijnse ballingen",
+"beschrijving": "Fáver, zelf een Argentijn in Barcelona, praat met mannen en vrouwen die na de staatsgreep van 1976 hun land moesten verlaten. Ze vertellen over vrienden die verdwenen, over het opbouwen van een nieuw leven en over de vraag of je ooit nog terug kunt. De film won in 1994 de hoofdprijs op IDFA. Hij is in het Spaans, met Spaanse ondertitels, en staat op het kanaal van de regisseur.",
+"duur": 76,
+"taal": "Spaans (Spaanse ondertitels)",
+"kort": "Héctor Fáver laat Argentijnen die tijdens de militaire dictatuur naar Spanje vluchtten vertellen over ballingschap en heimwee.",
+"kort_en": "Héctor Fáver lets Argentines who fled to Spain during the military dictatorship talk about exile and homesickness.",
+"beschrijving_en": "Fáver, himself an Argentine in Barcelona, talks to men and women who had to leave their country after the 1976 coup. They talk about friends who disappeared, about building a new life and about whether you can ever go back. The film won the main award at IDFA in 1994. It is in Spanish, with Spanish subtitles, and is on the director's own channel.",
+"onderwerp_en": "Argentine exiles",
+"taal_en": "Spanish (Spanish subtitles)",
+"onderwerpen": [
+"politiek"
 ]
 }
 ]
