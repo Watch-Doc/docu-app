@@ -47,3 +47,10 @@ footer{color:var(--zacht);font-size:13px;padding:0 24px 24px}
 .t-muziek{--c:#b0452a}.t-nl{--c:#c25a12}.t-tip{--c:#3d6b5a}
 .kaart .k{margin:0 10px 12px;padding:0;color:#d6d2ca;font-size:14px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .leeg{color:var(--zacht);grid-column:1/-1}
+
+/* Meldknop in het detailvenster */
+.meld{margin:12px 0}
+.meld [hidden]{display:none!important}
+.meld label{display:block;margin:8px 0;font-weight:600}
+.meld select,.meld input{display:block;width:100%;margin-top:6px;font-weight:400}
+.meld .m-bedankt{color:var(--zacht)}

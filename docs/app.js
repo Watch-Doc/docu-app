@@ -83,6 +83,7 @@ function open(id){
   $('d-tekst').textContent=WD.veld(x,'beschrijving',WD.taal);
   $('d-extra').textContent=[x.tip_van?t('tipVan')+x.tip_van:'',x.taal?t('taal')+WD.veld(x,'taal',WD.taal):'',WD.streaming(x,WD.taal)?t('ookVia')+WD.streaming(x,WD.taal):''].filter(Boolean).join(' · ');
   $('d-yt').href='https://www.youtube.com/watch?v='+encodeURIComponent(x.id)+(x.playlist?'&list='+encodeURIComponent(x.playlist):'');
+  if($('d-meld').dataset.id!==x.id||$('d-meld').dataset.taal!==WD.taal){WD.meld($('d-meld'),x);$('d-meld').dataset.id=x.id;$('d-meld').dataset.taal=WD.taal}
   document.title=x.titel+' · Watch Doc';
   $('detail').hidden=false;document.body.classList.add('open');
   return true;

@@ -53,7 +53,10 @@ var T={
     fNog:'Nog een tip',fNaarLijst:'Naar de lijst',eNaam:'Vul je naam in.',eTitel:'Vul de titel van de documentaire in.',
     eLink:'Dit lijkt geen YouTube-link. Plak de link van de video, bijvoorbeeld https://www.youtube.com/watch?v=…',eGenre:'Kies minstens één genre.',
     eAl:'Deze video staat al op Watch Doc: ',eNiet:'Het formulier is nog niet gekoppeld. Probeer het later nog eens.',
-    eMislukt:'Versturen lukte niet. Controleer je internetverbinding en probeer het opnieuw.'},
+    eMislukt:'Versturen lukte niet. Controleer je internetverbinding en probeer het opnieuw.',
+    meld:'Werkt niet of verkeerde video? Meld het',mReden:'Wat is er mis?',mKies:'Kies wat er mis is',mAnder:'Andere video dan gedacht',
+    mWeg:'Video verwijderd',mAnders:'Anders',mUitleg:'Wat is er aan de hand?',mVerstuur:'Melden',
+    mBedankt:'Bedankt voor je melding! We zoeken een nieuwe link voor deze docu.',eReden:'Kies wat er mis is.',eUitleg:'Beschrijf kort wat er mis is.'},
   en:{zoek:'Search title, artist or subject',toevoegen:'Suggest',over:'About this site',overKort:'About',overRest:' this site',terug:'Back',alles:'All',alleMuziek:'All music',
     alleGenres:'All genres',alleScores:'All IMDb scores',sortImdb:'Best IMDb first',sortNieuw:'Newest first',sortOud:'Oldest first',
     sortTitel:'Title A-Z',sortKort:'Shortest first',titels:'titles',laden:'Loading the list…',
@@ -68,7 +71,10 @@ var T={
     fNog:'Another tip',fNaarLijst:'Back to the list',eNaam:'Please enter your name.',eTitel:'Please enter the title of the documentary.',
     eLink:'This does not look like a YouTube link. Paste the link of the video, for example https://www.youtube.com/watch?v=…',eGenre:'Choose at least one genre.',
     eAl:'This video is already on Watch Doc: ',eNiet:'The form is not connected yet. Please try again later.',
-    eMislukt:'Sending failed. Check your internet connection and try again.'}
+    eMislukt:'Sending failed. Check your internet connection and try again.',
+    meld:'Not working or wrong video? Report it',mReden:'What is wrong?',mKies:'Choose what is wrong',mAnder:'Different video than expected',
+    mWeg:'Video removed',mAnders:'Other',mUitleg:'What is the problem?',mVerstuur:'Report',
+    mBedankt:'Thanks for your report! We will look for a new link for this documentary.',eReden:'Choose what is wrong.',eUitleg:'Briefly describe what is wrong.'}
 };
 
 function genres(x){var g=[(x.genre||'').split('/')[0].trim().toLowerCase()];
@@ -93,6 +99,48 @@ function kort(x,taal){var k=veld(x,'kort',taal);if(k)return k;
 function streaming(x,taal){var s=x.streaming||'';if(/niet beschikbaar/i.test(s))return '';
   if(taal==='en')s=s.replace(/Alleen huur\/koop/g,'Rent/buy only').replace(/huur\/koop/g,'rent/buy').replace(/gratis met reclame/g,'free with ads').replace(/ en /g,' and ');
   return s}
-window.WD={streaming:streaming,ONDERWERPEN:ONDERWERPEN,EXTRA:EXTRA,MUZIEKGENRES:MUZIEKGENRES,T:T,genres:genres,past:past,label:label,
+
+/* Meldknop: gebruikers melden een video die niet (meer) werkt of de verkeerde docu laat zien.
+   Meldingen gaan naar een Google Formulier (antwoorden in een Google Sheet); de dagelijkse run zoekt dan een nieuwe link.
+   Vul de link van het formulier en de entry-nummers in. Leeg = knop verborgen. */
+var MELD={
+  actie:'',
+  titel:'',      // titel van de docu
+  id:'',         // video-ID op Watch Doc
+  reden:'',      // 'Andere video dan gedacht', 'Video verwijderd' of 'Anders'
+  toelichting:'' // vrije tekst (bij 'Anders' verplicht)
+};
+var REDENEN=[['Andere video dan gedacht','mAnder'],['Video verwijderd','mWeg'],['Anders','mAnders']];
+function meld(el,x){
+  var T=WD.T[WD.taal],F=MELD;el.innerHTML='';if(!F.actie||!x)return;
+  function e(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  var gemeld=false;try{gemeld=(JSON.parse(localStorage.getItem('gemeld')||'[]')).indexOf(x.id)>=0}catch(er){}
+  el.innerHTML='<button type="button" class="nav knop grijs m-open">'+e(T.meld)+'</button>'
+    +'<form class="m-form" hidden><label>'+e(T.mReden)+'<select class="nav m-reden"><option value="">'+e(T.mKies)+'</option>'
+    +REDENEN.map(function(r){return '<option value="'+e(r[0])+'">'+e(T[r[1]])+'</option>'}).join('')+'</select></label>'
+    +'<label class="m-uitleg" hidden>'+e(T.mUitleg)+'<input class="nav m-tekst" type="text" maxlength="300" autocomplete="off"></label>'
+    +'<p class="fout m-fout" hidden></p><button type="submit" class="nav knop m-verstuur">'+e(T.mVerstuur)+'</button></form>'
+    +'<p class="m-bedankt" hidden>'+e(T.mBedankt)+'</p>';
+  var q=function(c){return el.querySelector('.'+c)},form=q('m-form'),reden=q('m-reden'),tekst=q('m-tekst');
+  function klaar(){q('m-open').hidden=true;form.hidden=true;q('m-bedankt').hidden=false}
+  if(gemeld)return klaar();
+  function fout(t){q('m-fout').textContent=t;q('m-fout').hidden=!t}
+  q('m-open').onclick=function(){q('m-open').hidden=true;form.hidden=false;reden.focus()};
+  reden.onchange=function(){q('m-uitleg').hidden=reden.value!=='Anders';fout('')};
+  form.onsubmit=function(ev){
+    ev.preventDefault();fout('');
+    if(!reden.value)return fout(T.eReden),reden.focus();
+    if(reden.value==='Anders'&&!tekst.value.trim())return fout(T.eUitleg),tekst.focus();
+    var d=new URLSearchParams();d.append(F.titel,x.titel);d.append(F.id,x.id);d.append(F.reden,reden.value);
+    if(F.toelichting)d.append(F.toelichting,tekst.value.trim());
+    var b=q('m-verstuur');b.disabled=true;b.textContent=T.fBezig;
+    /* Google Formulieren geeft geen CORS-antwoord: 'no-cors' verstuurt wel, maar het antwoord is niet te lezen */
+    fetch(F.actie,{method:'POST',mode:'no-cors',body:d}).then(function(){
+      try{var l=JSON.parse(localStorage.getItem('gemeld')||'[]');l.push(x.id);localStorage.setItem('gemeld',JSON.stringify(l.slice(-200)))}catch(er){}
+      klaar();
+    }).catch(function(){fout(T.eMislukt)}).then(function(){b.disabled=false;b.textContent=T.mVerstuur});
+  };
+}
+window.WD={meld:meld,MELD:MELD,streaming:streaming,ONDERWERPEN:ONDERWERPEN,EXTRA:EXTRA,MUZIEKGENRES:MUZIEKGENRES,T:T,genres:genres,past:past,label:label,
   genreNaam:genreNaam,veld:veld,kort:kort};
 })();

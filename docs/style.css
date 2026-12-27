@@ -118,3 +118,11 @@ html[lang="nl"] .taal-en,html[lang="en"] .taal-nl{display:none}
   .over{font-size:12px;padding:3px 12px 3px 0}
   .kop{gap:6px}.vlaggen{gap:4px}.vlag{width:27px;height:19px}.toevoegen{padding:6px 10px}
 }
+
+/* Meldknop in het detailvenster */
+.meld{margin:12px 0}
+.meld [hidden]{display:none!important}
+.meld label{display:block;margin:8px 0;font-weight:600}
+.meld select,.meld input{display:block;width:100%;margin-top:6px;font-weight:400}
+.meld .m-verstuur{background:var(--accent);border-color:var(--accent)}
+.meld .m-bedankt{color:var(--zacht)}
