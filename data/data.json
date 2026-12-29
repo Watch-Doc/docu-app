@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-28 08:30",
+"versie": "2026-12-29 08:32",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -9163,14 +9163,14 @@
 "beschrijving": "Constantin en Elena zijn tachtig en leven op het platteland van Roemenië in een vast ritme van werk, gebed en zorg voor elkaar. Elena weeft tapijten, Constantin snijdt hout en ze zingen samen oude liedjes. Er gebeurt weinig, maar juist daardoor zie je hoeveel liefde er in kleine gebaren zit. De regisseur zet de film zelf gratis online, met Engelse ondertitels.",
 "duur": 97,
 "taal": "Roemeens (Engelse ondertitels)",
+"onderwerpen": [
+"maatschappij"
+],
 "kort": "Andrei Dăscălescu filmt zijn grootouders, die al meer dan vijftig jaar samen in een Roemeens dorp wonen, weven en zingen.",
 "kort_en": "Andrei Dăscălescu films his grandparents, who have lived, woven and sung together in a Romanian village for more than fifty years.",
 "beschrijving_en": "Constantin and Elena are eighty and live in rural Romania in a steady rhythm of work, prayer and caring for each other. Elena weaves rugs, Constantin carves wood and they sing old songs together. Little happens, but that is exactly why you see how much love lies in small gestures. The director put the film online for free himself, with English subtitles.",
 "onderwerp_en": "An elderly Romanian couple",
-"taal_en": "Romanian (English subtitles)",
-"onderwerpen": [
-"maatschappij"
-]
+"taal_en": "Romanian (English subtitles)"
 },
 {
 "id": "XCPj2scCakE",
@@ -9182,14 +9182,14 @@
 "beschrijving": "Dan Alexe volgt een derwisjgemeenschap in het voormalige Joegoslavië, waar het geloof is verweven met familieruzies en macht. De twee sjeiks strijden om aanhang en om de eer van het ritueel waarbij gelovigen zich met spiesen doorboren. De film laat met droge humor zien hoe ver de praktijk is afgedreven van het oorspronkelijke soefisme. Hij staat op het kanaal van de regisseur.",
 "duur": 67,
 "taal": "Macedonisch en Albanees",
+"onderwerpen": [
+"maatschappij"
+],
 "kort": "In Macedonië ruziën twee sjeiks van een soefi-broederschap over wie zich bij het Nieuwjaarsritueel mag doorboren.",
 "kort_en": "In Macedonia, two sheikhs of a Sufi brotherhood quarrel over who gets to pierce themselves at the New Year ritual.",
 "beschrijving_en": "Dan Alexe follows a dervish community in former Yugoslavia, where faith is intertwined with family feuds and power. The two sheikhs compete for followers and for the honour of the ritual in which believers pierce themselves with skewers. With dry humour, the film shows how far the practice has drifted from traditional Sufism. It is on the director's own channel.",
 "onderwerp_en": "Dervishes in Macedonia",
-"taal_en": "Macedonian and Albanian",
-"onderwerpen": [
-"maatschappij"
-]
+"taal_en": "Macedonian and Albanian"
 },
 {
 "id": "zV4hR3NKbcI",
@@ -9201,14 +9201,14 @@
 "beschrijving": "Joya werd beroemd toen ze in de Loya Jirga de krijgsheren misdadigers noemde. In haar provincie Farah voert ze campagne onder constante bedreiging, met lijfwachten en wisselende slaapplaatsen. Tussendoor komen vrouwen en mannen bij haar met problemen die niemand anders oplost. De film won de World Cinema-juryprijs op Sundance.",
 "duur": 58,
 "taal": "Dari en Pasjtoe",
+"onderwerpen": [
+"politiek"
+],
 "kort": "Eva Mulvad volgt de 27-jarige Malalai Joya, die zich in 2005 kandidaat stelt voor het Afghaanse parlement en de krijgsheren openlijk uitdaagt.",
 "kort_en": "Eva Mulvad follows 27-year-old Malalai Joya, who stands for the Afghan parliament in 2005 and openly challenges the warlords.",
 "beschrijving_en": "Joya became famous when she called the warlords criminals at the Loya Jirga. In her province of Farah she campaigns under constant threat, with bodyguards and changing places to sleep. In between, women and men come to her with problems nobody else will solve. The film won the World Cinema jury prize at Sundance.",
 "onderwerp_en": "Malalai Joya in Afghanistan",
-"taal_en": "Dari and Pashto",
-"onderwerpen": [
-"politiek"
-]
+"taal_en": "Dari and Pashto"
 },
 {
 "id": "bXmuWecIQos",
@@ -9220,15 +9220,15 @@
 "beschrijving": "De film springt van rellen bij de G8-top in Genua naar sekspoppenfabrieken, Cubaanse winkels en toespraken van George W. Bush en Fidel Castro. Toespraken worden geremixt tot muziek, zodat de boodschap blijft hangen. Zerzan legt uit waarom hij vindt dat technologie en consumptie ons ongelukkig maken. Het is meer een pamflet dan een evenwichtige documentaire.",
 "duur": 51,
 "taal": "Engels",
+"onderwerpen": [
+"maatschappij",
+"politiek"
+],
 "kort": "Erik Gandini maakt een snel gemonteerde, ritmische film over consumentisme, met de anarchist John Zerzan als gids.",
 "kort_en": "Erik Gandini makes a fast-cut, rhythmic film about consumerism, with the anarchist John Zerzan as a guide.",
 "beschrijving_en": "The film jumps from riots at the G8 summit in Genoa to sex doll factories, Cuban shops and speeches by George W. Bush and Fidel Castro. Speeches are remixed into music so the message sticks. Zerzan explains why he thinks technology and consumption make us unhappy. It is more a pamphlet than a balanced documentary.",
 "onderwerp_en": "Consumerism and globalisation",
-"taal_en": "English",
-"onderwerpen": [
-"maatschappij",
-"politiek"
-]
+"taal_en": "English"
 },
 {
 "id": "wUzEPJFNAKs",
@@ -9240,15 +9240,15 @@
 "beschrijving": "Storck en Joris Ivens maakten in 1933 Misère au Borinage over de ellende in het Waalse mijngebied. Jean laat zien dat de mijnen dicht zijn, maar de armoede is gebleven: werkloosheid, slechte huizen en kinderen zonder toekomst. Hij schrijft zijn film als een brief aan Storck en zet oude en nieuwe beelden naast elkaar. Hij staat op het kanaal van de regisseur.",
 "duur": 61,
 "taal": "Frans",
+"onderwerpen": [
+"maatschappij",
+"geschiedenis"
+],
 "kort": "Patric Jean keert terug naar de Belgische Borinage, waar Henri Storck in 1933 de armoede van de mijnwerkers filmde.",
 "kort_en": "Patric Jean returns to Belgium's Borinage, where Henri Storck filmed the miners' poverty in 1933.",
 "beschrijving_en": "In 1933 Storck and Joris Ivens made Misère au Borinage about the misery in the Walloon mining region. Jean shows that the mines have closed but the poverty has stayed: unemployment, poor housing and children without prospects. He writes his film as a letter to Storck and sets old and new footage side by side. It is on the director's own channel.",
 "onderwerp_en": "The Borinage in Belgium",
-"taal_en": "French",
-"onderwerpen": [
-"maatschappij",
-"geschiedenis"
-]
+"taal_en": "French"
 },
 {
 "id": "oRhczR9ihgA",
@@ -9260,14 +9260,14 @@
 "beschrijving": "Antonia Santiago Amador, La Chana, was in de jaren zestig en zeventig een sensatie, met een razendsnel voetenwerk dat ze zichzelf had geleerd. Op het hoogtepunt van haar carrière verdween ze, en pas nu vertelt ze waarom. Je ziet haar als oudere vrouw, die zittend op een stoel nog altijd het publiek in vervoering brengt. De film won de publieksprijs op IDFA.",
 "duur": 82,
 "taal": "Spaans (Engelse ondertitels)",
+"onderwerpen": [
+"kunst"
+],
 "kort": "Lucija Stojević volgt de legendarische flamencodanseres La Chana, die na 23 jaar terugkeert op het podium.",
 "kort_en": "Lucija Stojević follows legendary flamenco dancer La Chana as she returns to the stage after 23 years.",
 "beschrijving_en": "Antonia Santiago Amador, La Chana, was a sensation in the 1960s and 1970s, with lightning-fast footwork she taught herself. At the height of her career she disappeared, and only now does she tell why. You see her as an older woman who, seated on a chair, still holds audiences spellbound. The film won the audience award at IDFA.",
 "onderwerp_en": "Flamenco dancer La Chana",
-"taal_en": "Spanish (English subtitles)",
-"onderwerpen": [
-"kunst"
-]
+"taal_en": "Spanish (English subtitles)"
 },
 {
 "id": "quO_Dzm4rnk",
@@ -9279,15 +9279,15 @@
 "beschrijving": "Girl Talk maakt nummers van tientallen samples van anderen en is daarmee technisch gezien illegaal bezig. Gaylor stelt een manifest op: cultuur bouwt altijd voort op het verleden, en het auteursrecht zou dat moeten toestaan. Hij praat met Lawrence Lessig, Cory Doctorow en Gilberto Gil, en remixt zijn eigen film in de stijl van zijn onderwerp. Hij staat op het officiële kanaal van het NFB.",
 "duur": 86,
 "taal": "Engels",
+"onderwerpen": [
+"maatschappij",
+"wetenschap"
+],
 "kort": "Brett Gaylor en mash-upartiest Girl Talk onderzoeken hoe het auteursrecht botst met creativiteit in het internettijdperk.",
 "kort_en": "Brett Gaylor and mashup artist Girl Talk explore how copyright clashes with creativity in the internet age.",
 "beschrijving_en": "Girl Talk makes tracks out of dozens of other people's samples, which is technically illegal. Gaylor drafts a manifesto: culture always builds on the past, and copyright should allow that. He talks to Lawrence Lessig, Cory Doctorow and Gilberto Gil, and remixes his own film in the style of his subject. It is on the NFB's official channel.",
 "onderwerp_en": "Copyright and remix culture",
-"taal_en": "English",
-"onderwerpen": [
-"maatschappij",
-"wetenschap"
-]
+"taal_en": "English"
 },
 {
 "id": "zOb1NJAuuTs",
@@ -9299,14 +9299,14 @@
 "beschrijving": "Elliott bedacht haar beroemde oefening in 1968, de dag na de moord op Martin Luther King, voor haar klas in Iowa. In deze film doet ze het met volwassenen: mensen met blauwe ogen worden vernederd en genegeerd, mensen met bruine ogen krijgen voorrang. Je ziet hoe snel de deelnemers zich aanpassen en hoe pijnlijk het wordt. Bertram Verhaag wisselt de workshop af met het verhaal van hoe haar dorp zich tegen haar keerde.",
 "duur": 93,
 "taal": "Engels",
+"onderwerpen": [
+"maatschappij"
+],
 "kort": "Lerares Jane Elliott laat een groep volwassenen een dag lang voelen hoe discriminatie werkt, puur op basis van oogkleur.",
 "kort_en": "Teacher Jane Elliott makes a group of adults feel for a day how discrimination works, purely based on eye colour.",
 "beschrijving_en": "Elliott devised her famous exercise in 1968, the day after Martin Luther King's assassination, for her class in Iowa. In this film she does it with adults: blue-eyed people are humiliated and ignored, brown-eyed people get priority. You see how quickly the participants adapt and how painful it becomes. Bertram Verhaag intercuts the workshop with the story of how her town turned against her.",
 "onderwerp_en": "Jane Elliott and racism",
-"taal_en": "English",
-"onderwerpen": [
-"maatschappij"
-]
+"taal_en": "English"
 },
 {
 "id": "NDZqK4dBQvI",
@@ -9318,14 +9318,14 @@
 "beschrijving": "Sovjetcamerateams filmden aan het front hoe het Rode Leger de Duitse opmars voor Moskou stopte en terugdreef. Je ziet bevroren slagvelden, verwoeste dorpen en de gevolgen van de bezetting, soms met harde beelden. Voor het Amerikaanse publiek werd de film opnieuw gemonteerd en ingesproken door Edward G. Robinson. Het is propaganda, maar ook een unieke kijk op het oostfront.",
 "duur": 56,
 "taal": "Engels",
+"onderwerpen": [
+"geschiedenis"
+],
 "kort": "Deze Sovjetdocumentaire over de verdediging van Moskou in 1941 won in de Engelstalige versie een Oscar.",
 "kort_en": "This Soviet documentary about the defence of Moscow in 1941 won an Oscar in its English-language version.",
 "beschrijving_en": "Soviet camera crews filmed at the front as the Red Army halted the German advance on Moscow and drove it back. You see frozen battlefields, destroyed villages and the effects of the occupation, sometimes in harsh images. For American audiences the film was re-edited and narrated by Edward G. Robinson. It is propaganda, but also a unique view of the Eastern Front.",
 "onderwerp_en": "The Battle of Moscow",
-"taal_en": "English",
-"onderwerpen": [
-"geschiedenis"
-]
+"taal_en": "English"
 },
 {
 "id": "Sa9-nTBwAwk",
@@ -9337,14 +9337,14 @@
 "beschrijving": "Capra zet een 'vrije wereld' tegenover een 'slavenwereld' van Duitsland, Italië en Japan. Hij gebruikt daarvoor journaalbeelden, animaties en zelfs beelden uit vijandelijke propaganda, zoals Triumph of the Will. De film werd eerst aan soldaten vertoond en later in de bioscoop, en won een Oscar. Het is een schoolvoorbeeld van oorlogspropaganda.",
 "duur": 53,
 "taal": "Engels",
+"onderwerpen": [
+"geschiedenis"
+],
 "kort": "Het eerste deel van Frank Capra's Why We Fight-reeks moest Amerikaanse soldaten uitleggen waarom ze ten strijde trokken.",
 "kort_en": "The first part of Frank Capra's Why We Fight series was meant to explain to American soldiers why they were going to war.",
 "beschrijving_en": "Capra contrasts a 'free world' with a 'slave world' of Germany, Italy and Japan. He uses newsreel footage, animation and even images from enemy propaganda such as Triumph of the Will. The film was first shown to soldiers and later in cinemas, and won an Oscar. It is a textbook example of wartime propaganda.",
 "onderwerp_en": "Why America fought",
-"taal_en": "English",
-"onderwerpen": [
-"geschiedenis"
-]
+"taal_en": "English"
 },
 {
 "id": "Hb8Q8iMBQRA",
@@ -9356,13 +9356,655 @@
 "beschrijving": "In het huis van Susan Tom in Californië wonen onder anderen een jongen met de vlinderziekte, een meisje zonder benen en een tiener met woedeaanvallen. De film volgt het gezin een jaar lang, met verjaardagen, ziekenhuisbezoeken en ruzies. Susan houdt alles draaiende met humor en volharding, maar ook zij raakt soms op. De film won de publieksprijs en de regieprijs op Sundance.",
 "duur": 82,
 "taal": "Engels",
+"onderwerpen": [
+"mensen"
+],
 "kort": "Jonathan Karsh volgt Susan Tom, een alleenstaande moeder die elf kinderen met zware handicaps of ziektes heeft geadopteerd.",
 "kort_en": "Jonathan Karsh follows Susan Tom, a single mother who has adopted eleven children with severe disabilities or illnesses.",
 "beschrijving_en": "Susan Tom's house in California is home to, among others, a boy with epidermolysis bullosa, a girl without legs and a teenager with fits of rage. The film follows the family for a year, with birthdays, hospital visits and fights. Susan keeps everything going with humour and persistence, but she too sometimes runs out of steam. The film won the audience award and the directing award at Sundance.",
 "onderwerp_en": "A mother of eleven adopted children",
+"taal_en": "English"
+},
+{
+"id": "HJvrPqoCQ0w",
+"titel": "Desert Victory",
+"jaar": 1943,
+"lijst": "docu",
+"genre": "geschiedenis/oorlog",
+"onderwerp": "De slag bij El Alamein",
+"beschrijving": "Roy Boulting monteerde de beelden van de Army Film and Photographic Unit tot een verslag van de strijd tussen Montgomery's Achtste Leger en de troepen van Rommel. Je ziet de voorbereiding, het nachtelijke artilleriebombardement en de achtervolging door de woestijn. Kaarten en een verteller houden het overzicht. Er sneuvelden ook cameramensen tijdens de opnames.",
+"duur": 70,
+"taal": "Engels",
+"kort": "Britse legercameramensen filmden de veldtocht in Noord-Afrika, van El Alamein tot de opmars naar Tripoli. De film won een Oscar.",
+"kort_en": "British Army cameramen filmed the North African campaign, from El Alamein to the advance on Tripoli. The film won an Oscar.",
+"beschrijving_en": "Roy Boulting edited the Army Film and Photographic Unit's footage into an account of the battle between Montgomery's Eighth Army and Rommel's forces. You see the preparations, the night-time artillery barrage and the pursuit across the desert. Maps and a narrator keep the overview clear. Several cameramen were killed during filming.",
+"onderwerp_en": "The Battle of El Alamein",
 "taal_en": "English",
 "onderwerpen": [
-"mensen"
+"geschiedenis"
+]
+},
+{
+"id": "PedjtQr7XrM",
+"titel": "The Battle of Russia",
+"jaar": 1943,
+"lijst": "docu",
+"genre": "geschiedenis/oorlog",
+"onderwerp": "Het oostfront in de Tweede Wereldoorlog",
+"beschrijving": "Capra en Anatole Litvak gebruikten Sovjetjournaals en archiefbeelden om Amerikanen hun nieuwe bondgenoot te laten zien. De film gaat over de inval van 1941, het beleg van Leningrad en de slag om Stalingrad. Hij is duidelijk propaganda, maar ook een indrukwekkende montage van oorlogsbeelden. De film werd genomineerd voor een Oscar.",
+"duur": 83,
+"taal": "Engels",
+"kort": "Het vijfde deel van Frank Capra's Why We Fight-reeks vertelt hoe de Sovjet-Unie zich verzette tegen de Duitse inval.",
+"kort_en": "The fifth part of Frank Capra's Why We Fight series tells how the Soviet Union resisted the German invasion.",
+"beschrijving_en": "Capra and Anatole Litvak used Soviet newsreels and archive footage to show Americans their new ally. The film covers the 1941 invasion, the siege of Leningrad and the Battle of Stalingrad. It is clearly propaganda, but also an impressive montage of war footage. The film was nominated for an Oscar.",
+"onderwerp_en": "The Eastern Front in the Second World War",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis"
+]
+},
+{
+"id": "SHM8B2QlCnM",
+"titel": "Report from the Aleutians",
+"jaar": 1943,
+"lijst": "docu",
+"genre": "geschiedenis/oorlog",
+"onderwerp": "Amerikaanse soldaten op de Aleoeten",
+"beschrijving": "De Japanners hadden twee eilanden van de Aleoeten bezet, en vanaf het eiland Adak vlogen Amerikaanse bommenwerpers aanvallen op Kiska. Huston laat eerst het dagelijkse werk zien: de basis bouwen, wachten, vechten tegen het weer. Daarna vliegt hij mee op een bombardementsvlucht. De film werd genomineerd voor een Oscar.",
+"duur": 47,
+"taal": "Engels",
+"kort": "John Huston filmde in kleur het leven van Amerikaanse soldaten op een vliegbasis op de koude, mistige Aleoeten.",
+"kort_en": "John Huston filmed, in colour, the lives of American soldiers at an air base in the cold, foggy Aleutian Islands.",
+"beschrijving_en": "The Japanese had occupied two of the Aleutian Islands, and American bombers flew raids on Kiska from the island of Adak. Huston first shows the daily work: building the base, waiting, battling the weather. Then he flies along on a bombing mission. The film was nominated for an Oscar.",
+"onderwerp_en": "American soldiers in the Aleutian Islands",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis"
+]
+},
+{
+"id": "Mh0Id9z5M2w",
+"titel": "War Department Report",
+"jaar": 1943,
+"lijst": "docu",
+"genre": "geschiedenis/oorlog",
+"onderwerp": "De oorlogsmachine van de Asmogendheden",
+"beschrijving": "De film is gemaakt door de inlichtingendienst OSS en het ministerie van Oorlog. Met kaarten, cijfers en buitgemaakte beelden laat hij zien hoeveel soldaten, wapens en grondstoffen de vijand had. De boodschap aan het publiek: de oorlog is nog lang niet gewonnen. De film werd genomineerd voor een Oscar. Deze kopie komt uit het archief van het San Diego Air and Space Museum.",
+"duur": 46,
+"taal": "Engels",
+"kort": "Een Amerikaanse regeringsfilm uit 1943 brengt de militaire kracht van Duitsland en Japan in kaart, en wat de geallieerden daar tegenover zetten.",
+"kort_en": "A 1943 American government film maps out the military strength of Germany and Japan, and what the Allies set against it.",
+"beschrijving_en": "The film was made by the OSS intelligence service and the War Department. With maps, figures and captured footage, it shows how many soldiers, weapons and raw materials the enemy had. The message to audiences: the war is far from won. The film was nominated for an Oscar. This copy comes from the archive of the San Diego Air and Space Museum.",
+"onderwerp_en": "The Axis war machine",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis"
+]
+},
+{
+"id": "p1DmfNSUJLA",
+"titel": "The Fighting Lady",
+"jaar": 1944,
+"lijst": "docu",
+"genre": "geschiedenis/oorlog",
+"onderwerp": "Een vliegdekschip in de Stille Oceaan",
+"beschrijving": "De film is in kleur gedraaid aan boord van het vliegdekschip USS Yorktown. Je ziet het leven van de matrozen, de start en landing van de vliegtuigen en aanvallen op Japanse eilanden en schepen. Veel luchtgevechten zijn gefilmd met camera's in de vliegtuigen zelf. Acteur Robert Taylor vertelt.",
+"duur": 55,
+"taal": "Engels",
+"kort": "Fotograaf Edward Steichen volgde de bemanning van een Amerikaans vliegdekschip in de oorlog in de Stille Oceaan. De film won een Oscar.",
+"kort_en": "Photographer Edward Steichen followed the crew of an American aircraft carrier in the Pacific War. The film won an Oscar.",
+"beschrijving_en": "The film was shot in colour aboard the aircraft carrier USS Yorktown. You see the sailors' lives, aircraft taking off and landing, and attacks on Japanese islands and ships. Much of the aerial combat was filmed with cameras mounted in the planes. Actor Robert Taylor narrates.",
+"onderwerp_en": "An aircraft carrier in the Pacific",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis"
+]
+},
+{
+"id": "jxLRV3dPw1I",
+"titel": "Resisting Enemy Interrogation",
+"jaar": 1944,
+"lijst": "docu",
+"genre": "geschiedenis/oorlog",
+"onderwerp": "Verhoren van krijgsgevangenen",
+"beschrijving": "De bemanning van een Amerikaanse bommenwerper wordt gevangengenomen en is ervan overtuigd dat ze niets verraden. Toch halen de Duitsers met vriendelijkheid, trucs en kleine slordigheden precies de informatie binnen die ze nodig hebben. De film was bedoeld om soldaten te leren zwijgen. Hij werd genomineerd voor een Oscar.",
+"duur": 66,
+"taal": "Engels",
+"kort": "Een gespeelde trainingsfilm van het Amerikaanse leger laat zien hoe Duitse ondervragers neergeschoten vliegeniers aan het praten krijgen.",
+"kort_en": "A dramatised US Army training film shows how German interrogators get downed airmen to talk.",
+"beschrijving_en": "The crew of an American bomber is captured and convinced they are giving nothing away. Yet with friendliness, tricks and small slips, the Germans gather exactly the information they need. The film was meant to teach soldiers to keep quiet. It was nominated for an Oscar.",
+"onderwerp_en": "Interrogation of prisoners of war",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis"
+]
+},
+{
+"id": "TZY2wU8YHZk",
+"titel": "The True Glory",
+"jaar": 1945,
+"lijst": "docu",
+"genre": "geschiedenis/oorlog",
+"onderwerp": "Van D-Day tot de Duitse capitulatie",
+"beschrijving": "Carol Reed en Garson Kanin maakten de film uit beelden van honderden cameramensen. Generaal Eisenhower leidt hem in. In plaats van één verteller hoor je de stemmen van gewone soldaten, verpleegsters en burgers, vaak met humor. Zo volg je de landing in Normandië, de bevrijding van Parijs, de Ardennen en het einde van de oorlog.",
+"duur": 84,
+"taal": "Engels",
+"kort": "Een Brits-Amerikaanse film over de oorlog in West-Europa, van D-Day tot de overgave van Duitsland. De film won een Oscar.",
+"kort_en": "A British-American film about the war in Western Europe, from D-Day to Germany's surrender. The film won an Oscar.",
+"beschrijving_en": "Carol Reed and Garson Kanin built the film from the footage of hundreds of cameramen. General Eisenhower introduces it. Instead of a single narrator, you hear the voices of ordinary soldiers, nurses and civilians, often with humour. You follow the Normandy landings, the liberation of Paris, the Ardennes and the end of the war.",
+"onderwerp_en": "From D-Day to the German surrender",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis"
+]
+},
+{
+"id": "kbwszXc5G5s",
+"titel": "The Secret Land",
+"jaar": 1948,
+"lijst": "docu",
+"genre": "natuur/geschiedenis",
+"onderwerp": "Operatie Highjump op Antarctica",
+"beschrijving": "Onder leiding van admiraal Richard Byrd trokken duizenden mannen met schepen en vliegtuigen naar Antarctica. Ze brengen de kust in kaart, vechten tegen pakijs en zoeken naar een vermist vliegtuig. De beelden in kleur waren voor die tijd uniek. Acteurs Robert Montgomery, Robert Taylor en Van Heflin vertellen.",
+"duur": 70,
+"taal": "Engels",
+"kort": "De Amerikaanse marine filmde in 1946 en 1947 de grote expeditie Operatie Highjump naar Antarctica. De film won een Oscar.",
+"kort_en": "The US Navy filmed the large Operation Highjump expedition to Antarctica in 1946 and 1947. The film won an Oscar.",
+"beschrijving_en": "Led by Admiral Richard Byrd, thousands of men set off for Antarctica with ships and aircraft. They map the coast, battle pack ice and search for a missing plane. The colour footage was unique for its time. Actors Robert Montgomery, Robert Taylor and Van Heflin narrate.",
+"onderwerp_en": "Operation Highjump in Antarctica",
+"taal_en": "English",
+"onderwerpen": [
+"natuur",
+"geschiedenis"
+]
+},
+{
+"id": "7nzaFnxQ5DU",
+"titel": "The Quiet One",
+"jaar": 1948,
+"lijst": "docu",
+"genre": "mensen/maatschappij",
+"onderwerp": "Een getroebleerde jongen in Harlem",
+"beschrijving": "Donald groeit op zonder zorg van zijn ouders en praat bijna niet. Op de Wiltwyck School proberen begeleiders zijn vertrouwen te winnen. De film combineert gespeelde scènes met echte straatbeelden van Harlem. De tekst van de verteller is geschreven door James Agee. De film werd genomineerd voor twee Oscars.",
+"duur": 64,
+"taal": "Engels",
+"kort": "Sidney Meyers vertelt het verhaal van Donald, een eenzame zwarte jongen uit Harlem die naar een school voor probleemjongens gaat.",
+"kort_en": "Sidney Meyers tells the story of Donald, a lonely Black boy from Harlem who is sent to a school for troubled boys.",
+"beschrijving_en": "Donald grows up without care from his parents and barely speaks. At the Wiltwyck School, counsellors try to win his trust. The film combines staged scenes with real street footage of Harlem. The narration was written by James Agee. The film was nominated for two Oscars.",
+"onderwerp_en": "A troubled boy in Harlem",
+"taal_en": "English",
+"onderwerpen": [
+"maatschappij"
+]
+},
+{
+"id": "BqNNxamwnwk",
+"titel": "With These Hands",
+"jaar": 1950,
+"lijst": "docu",
+"genre": "geschiedenis/maatschappij",
+"onderwerp": "De vakbond van naaisters in New York",
+"beschrijving": "Een oude naaier kijkt terug op zijn leven in de kledingindustrie. Je ziet de staking van 1910, de brand in de Triangle-fabriek waarbij meer dan honderd arbeidsters omkwamen, en de groei van de vakbond ILGWU. De film is gemaakt in opdracht van die vakbond en geregisseerd door Jack Arnold. Hij werd genomineerd voor een Oscar.",
+"duur": 51,
+"taal": "Engels",
+"kort": "Een gespeelde documentaire over de vakbond van kledingarbeiders in New York, van de zweethokken tot betere rechten.",
+"kort_en": "A dramatised documentary about the garment workers' union in New York, from sweatshops to better rights.",
+"beschrijving_en": "An old garment worker looks back on his life in the clothing industry. You see the 1910 strike, the Triangle factory fire in which more than a hundred workers died, and the growth of the ILGWU union. The film was commissioned by that union and directed by Jack Arnold. It was nominated for an Oscar.",
+"onderwerp_en": "The garment workers' union in New York",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis",
+"maatschappij"
+]
+},
+{
+"id": "gvBYfba8nv8",
+"titel": "Kon-Tiki",
+"jaar": 1951,
+"lijst": "docu",
+"genre": "geschiedenis/natuur",
+"onderwerp": "De vlotreis van Thor Heyerdahl",
+"beschrijving": "Heyerdahl wilde bewijzen dat mensen uit Zuid-Amerika de eilanden in de Stille Oceaan hadden kunnen bereiken. De bemanning filmde zelf met een kleine camera tijdens de reis van ruim honderd dagen. Je ziet haaien, walvissen, stormen en de uiteindelijke stranding op een rif. De beelden zijn eenvoudig, maar het avontuur spreekt voor zich.",
+"duur": 58,
+"taal": "Engels",
+"kort": "Thor Heyerdahl voer in 1947 met vijf mannen op een balsahouten vlot van Peru naar Polynesië. De film won een Oscar.",
+"kort_en": "In 1947 Thor Heyerdahl sailed with five men on a balsa-wood raft from Peru to Polynesia. The film won an Oscar.",
+"beschrijving_en": "Heyerdahl wanted to prove that people from South America could have reached the Pacific islands. The crew filmed the voyage of more than a hundred days themselves with a small camera. You see sharks, whales, storms and the final landing on a reef. The footage is simple, but the adventure speaks for itself.",
+"onderwerp_en": "Thor Heyerdahl's raft voyage",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis",
+"natuur"
+]
+},
+{
+"id": "0W5GFtXz-wc",
+"titel": "Navajo",
+"jaar": 1952,
+"lijst": "docu",
+"genre": "mensen/geschiedenis",
+"onderwerp": "Een Navajo-jongen en de kostschool",
+"beschrijving": "De film is gedraaid in het Navajo-reservaat, met Navajo-spelers in plaats van acteurs. De jongen Bennie heeft zijn familie verloren en wantrouwt de mannen die hem naar de kostschool willen brengen. Ze achtervolgen hem tot in de oude rotswoningen van Canyon de Chelly. Het is een gespeeld verhaal in documentaire stijl, dat werd genomineerd voor twee Oscars.",
+"duur": 70,
+"taal": "Engels",
+"kort": "Een Navajo-jongen weigert naar een school van de witte Amerikanen te gaan en vlucht de woestijn in.",
+"kort_en": "A Navajo boy refuses to go to a white Americans' school and flees into the desert.",
+"beschrijving_en": "The film was shot on the Navajo reservation, with Navajo performers instead of actors. The boy Bennie has lost his family and distrusts the men who want to take him to boarding school. They pursue him into the ancient cliff dwellings of Canyon de Chelly. It is a staged story in documentary style that was nominated for two Oscars.",
+"onderwerp_en": "A Navajo boy and the boarding school",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis"
+]
+},
+{
+"id": "jVn-hi_O8m8",
+"titel": "The Conquest of Everest",
+"jaar": 1953,
+"lijst": "docu",
+"genre": "sport/geschiedenis",
+"onderwerp": "De eerste beklimming van de Mount Everest",
+"beschrijving": "De film volgt de expeditie van John Hunt vanaf de lange tocht door Nepal tot de klim door de Khumbu-ijsval en de laatste aanval op de top. Cameraman George Lowe was zelf bergbeklimmer en filmde hoog op de berg. Van de top zelf zijn alleen foto's. De film werd genomineerd voor een Oscar.",
+"duur": 77,
+"taal": "Engels",
+"kort": "Het officiële verslag van de Britse expeditie van 1953, waarbij Edmund Hillary en Tenzing Norgay als eersten de top van de Mount Everest haalden.",
+"kort_en": "The official record of the 1953 British expedition, in which Edmund Hillary and Tenzing Norgay became the first to reach the summit of Mount Everest.",
+"beschrijving_en": "The film follows John Hunt's expedition from the long trek through Nepal to the climb through the Khumbu Icefall and the final push for the summit. Cameraman George Lowe was a mountaineer himself and filmed high on the mountain. There are only photographs from the summit itself. The film was nominated for an Oscar.",
+"onderwerp_en": "The first ascent of Mount Everest",
+"taal_en": "English",
+"onderwerpen": [
+"sport",
+"geschiedenis"
+]
+},
+{
+"id": "49i0r2e8DtE",
+"titel": "A Queen Is Crowned",
+"jaar": 1953,
+"lijst": "docu",
+"genre": "geschiedenis",
+"onderwerp": "De kroning van koningin Elizabeth II",
+"beschrijving": "De film volgt de dag van 2 juni 1953, van de rijtoer door Londen tot de ceremonie in de kerk en de terugkeer naar Buckingham Palace. De tekst is geschreven door dichter Christopher Fry. Het was een enorm succes in de bioscopen en werd genomineerd voor een Oscar. Voor wie van ceremonieel houdt, is het een tijdcapsule.",
+"duur": 79,
+"taal": "Engels",
+"kort": "De kroning van Elizabeth II in Westminster Abbey, in kleur gefilmd en verteld door Laurence Olivier.",
+"kort_en": "The coronation of Elizabeth II in Westminster Abbey, filmed in colour and narrated by Laurence Olivier.",
+"beschrijving_en": "The film follows 2 June 1953, from the procession through London to the ceremony in the abbey and the return to Buckingham Palace. The narration was written by poet Christopher Fry. It was a huge success in cinemas and was nominated for an Oscar. For anyone who likes ceremony, it is a time capsule.",
+"onderwerp_en": "The coronation of Queen Elizabeth II",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis"
+]
+},
+{
+"id": "xr4FrELKfvk",
+"titel": "The Silent World",
+"jaar": 1956,
+"lijst": "docu",
+"genre": "natuur",
+"onderwerp": "De onderwaterwereld",
+"beschrijving": "Het was een van de eerste films die het leven onder water in kleur liet zien. Duikers zwemmen met vissen, onderzoeken een wrak en verkennen koraalriffen in de Middellandse Zee, de Rode Zee en de Indische Oceaan. Sommige scènes zijn nu omstreden, zoals het doden van haaien en een ongeluk met een walviskalf. Zo is de film ook een document van hoe men toen met de natuur omging.",
+"duur": 84,
+"taal": "Frans en Engels",
+"kort": "Jacques Cousteau en Louis Malle filmden in kleur de onderwaterwereld vanaf het schip Calypso. De film won de Gouden Palm en een Oscar.",
+"kort_en": "Jacques Cousteau and Louis Malle filmed the underwater world in colour from the ship Calypso. The film won the Palme d'Or and an Oscar.",
+"beschrijving_en": "It was one of the first films to show underwater life in colour. Divers swim with fish, explore a wreck and survey coral reefs in the Mediterranean, the Red Sea and the Indian Ocean. Some scenes are now controversial, such as the killing of sharks and an accident with a whale calf. That makes the film also a record of how people treated nature at the time.",
+"onderwerp_en": "The underwater world",
+"taal_en": "French and English",
+"onderwerpen": [
+"natuur"
+]
+},
+{
+"id": "Gf4B9v0s0CY",
+"titel": "Albert Schweitzer",
+"jaar": 1957,
+"lijst": "docu",
+"genre": "mensen",
+"onderwerp": "Albert Schweitzer in Lambaréné",
+"beschrijving": "Jerome Hill volgde Schweitzer in zijn dagelijks werk in het oerwoudziekenhuis en in zijn geboortedorp in de Elzas. Teksten van Schweitzer zelf worden voorgelezen, en je hoort hem orgel spelen. De film toont hem als een heilige, met weinig kritiek. Hij laat wel goed zien hoe het ziekenhuis werkte.",
+"duur": 81,
+"taal": "Engels",
+"kort": "Een portret van arts, organist en Nobelprijswinnaar Albert Schweitzer in zijn ziekenhuis in Lambaréné, Gabon. De film won een Oscar.",
+"kort_en": "A portrait of doctor, organist and Nobel laureate Albert Schweitzer at his hospital in Lambaréné, Gabon. The film won an Oscar.",
+"beschrijving_en": "Jerome Hill followed Schweitzer in his daily work at the jungle hospital and in his home village in Alsace. Schweitzer's own writings are read aloud, and you hear him play the organ. The film presents him as a saint, with little criticism. It does show clearly how the hospital worked.",
+"onderwerp_en": "Albert Schweitzer in Lambaréné",
+"taal_en": "English",
+"onderwerpen": [
+"maatschappij"
+]
+},
+{
+"id": "ZqMb9ThQEJI",
+"titel": "The Race for Space",
+"jaar": 1959,
+"lijst": "docu",
+"genre": "wetenschap/geschiedenis",
+"onderwerp": "De ruimtewedloop",
+"beschrijving": "De film begint bij de eerste raketpioniers en gaat via de Duitse V2 naar de Amerikaanse en Russische programma's van de jaren vijftig. Hij gebruikt ook zeldzame Sovjetbeelden. Journalist Mike Wallace vertelt. Het was een televisiefilm die werd genomineerd voor een Oscar.",
+"duur": 53,
+"taal": "Engels",
+"kort": "David L. Wolper vertelt het verhaal van de raketwedloop tussen de Verenigde Staten en de Sovjet-Unie, tot net na de Spoetnik.",
+"kort_en": "David L. Wolper tells the story of the rocket race between the United States and the Soviet Union, up to just after Sputnik.",
+"beschrijving_en": "The film starts with the first rocket pioneers and moves via the German V-2 to the American and Russian programmes of the 1950s. It also uses rare Soviet footage. Journalist Mike Wallace narrates. It was a television film that was nominated for an Oscar.",
+"onderwerp_en": "The space race",
+"taal_en": "English",
+"onderwerpen": [
+"wetenschap",
+"geschiedenis"
+]
+},
+{
+"id": "zMOxlsFPuTI",
+"titel": "Black Fox: The Rise and Fall of Adolf Hitler",
+"jaar": 1962,
+"lijst": "docu",
+"genre": "geschiedenis/politiek",
+"onderwerp": "Adolf Hitler",
+"beschrijving": "Louis Clyde Stoumen volgt Hitler van zijn jeugd in Oostenrijk tot zijn ondergang. Hij vergelijkt hem met de sluwe vos uit het oude dierenverhaal Reinaert de Vos, met tekeningen tussen de journaalbeelden door. Dietrich, die zelf Duitsland ontvluchtte, geeft het een persoonlijke lading. De film eindigt met de kampen.",
+"duur": 87,
+"taal": "Engels",
+"kort": "Marlene Dietrich vertelt het leven van Adolf Hitler, aan de hand van archiefbeelden. De film won een Oscar.",
+"kort_en": "Marlene Dietrich narrates the life of Adolf Hitler through archive footage. The film won an Oscar.",
+"beschrijving_en": "Louis Clyde Stoumen follows Hitler from his childhood in Austria to his downfall. He compares him to the cunning fox of the old animal fable Reynard the Fox, with drawings between the newsreel footage. Dietrich, who fled Germany herself, gives it a personal weight. The film ends with the camps.",
+"onderwerp_en": "Adolf Hitler",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis",
+"politiek"
+]
+},
+{
+"id": "ZSWxVfiR8nk",
+"titel": "Robert Frost: A Lover's Quarrel with the World",
+"jaar": 1963,
+"lijst": "docu",
+"genre": "kunst/mensen",
+"onderwerp": "Dichter Robert Frost",
+"beschrijving": "Je ziet Frost voorlezen voor volle zalen, praten met studenten en thuis in Vermont over zijn werk vertellen. Hij is grappig, eigenwijs en soms ongemakkelijk. De titel komt uit een van zijn gedichten. De film staat op het kanaal van The Frost Place, het museum in zijn oude huis.",
+"duur": 40,
+"taal": "Engels",
+"kort": "Shirley Clarke filmde de Amerikaanse dichter Robert Frost in zijn laatste levensjaren. De film won een Oscar.",
+"kort_en": "Shirley Clarke filmed the American poet Robert Frost in the last years of his life. The film won an Oscar.",
+"beschrijving_en": "You see Frost reading to packed halls, talking with students and discussing his work at home in Vermont. He is funny, stubborn and sometimes awkward. The title comes from one of his poems. The film is on the channel of The Frost Place, the museum in his former home.",
+"onderwerp_en": "Poet Robert Frost",
+"taal_en": "English",
+"onderwerpen": [
+"kunst"
+]
+},
+{
+"id": "dHaudpH_nBE",
+"titel": "World Without Sun",
+"jaar": 1964,
+"lijst": "docu",
+"genre": "natuur/wetenschap",
+"onderwerp": "Een onderwaterdorp in de Rode Zee",
+"beschrijving": "Het project Conshelf Two moest laten zien dat mensen langere tijd op de zeebodem konden leven en werken. Je ziet de woning onder water, de duikers die er slapen en eten, en een kleine duikboot die dieper gaat. Daarbij komen opvallende beelden van vissen en koraal. Het voelt als sciencefiction, maar het is echt gebeurd.",
+"duur": 93,
+"taal": "Frans en Engels",
+"kort": "Jacques Cousteau laat duikers een maand onder water wonen in een onderzoeksstation in de Rode Zee. De film won een Oscar.",
+"kort_en": "Jacques Cousteau has divers live underwater for a month in a research station in the Red Sea. The film won an Oscar.",
+"beschrijving_en": "The Conshelf Two project was meant to show that people could live and work on the seabed for long periods. You see the underwater dwelling, the divers sleeping and eating there, and a small submarine going deeper. Along with that come striking images of fish and coral. It feels like science fiction, but it really happened.",
+"onderwerp_en": "An underwater village in the Red Sea",
+"taal_en": "French and English",
+"onderwerpen": [
+"natuur",
+"wetenschap"
+]
+},
+{
+"id": "cmNgGUatYhc",
+"titel": "The Finest Hours",
+"jaar": 1964,
+"lijst": "docu",
+"genre": "geschiedenis/politiek",
+"onderwerp": "Winston Churchill",
+"beschrijving": "De film volgt Churchill van zijn jeugd en vroege carrière tot zijn leiderschap tijdens de Tweede Wereldoorlog. Hij gebruikt archiefbeelden, nagespeelde scènes en fragmenten uit zijn beroemde toespraken. Het is een bewonderend portret, gebaseerd op zijn eigen memoires. De film werd genomineerd voor een Oscar.",
+"duur": 110,
+"taal": "Engels",
+"kort": "Een documentaire over Winston Churchill en de oorlogsjaren, verteld door Orson Welles en met Churchills eigen stem.",
+"kort_en": "A documentary about Winston Churchill and the war years, narrated by Orson Welles and featuring Churchill's own voice.",
+"beschrijving_en": "The film follows Churchill from his youth and early career to his leadership during the Second World War. It uses archive footage, re-enacted scenes and excerpts from his famous speeches. It is an admiring portrait, based on his own memoirs. The film was nominated for an Oscar.",
+"onderwerp_en": "Winston Churchill",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis",
+"politiek"
+]
+},
+{
+"id": "OEnmCB5zmtI",
+"titel": "Four Days in November",
+"jaar": 1964,
+"lijst": "docu",
+"genre": "geschiedenis/politiek",
+"onderwerp": "De moord op John F. Kennedy",
+"beschrijving": "David L. Wolper en regisseur Mel Stuart gebruikten journaalbeelden, amateurfilms en interviews met getuigen. Je volgt Kennedy's aankomst in Dallas, de aanslag, de arrestatie van Lee Harvey Oswald, diens dood en de begrafenis. De film werd een jaar na de moord gemaakt en is daardoor nog heel rauw. Hij werd genomineerd voor een Oscar.",
+"duur": 122,
+"taal": "Engels",
+"kort": "Een reconstructie van de vier dagen in november 1963 waarin John F. Kennedy werd vermoord en begraven.",
+"kort_en": "A reconstruction of the four days in November 1963 in which John F. Kennedy was assassinated and buried.",
+"beschrijving_en": "David L. Wolper and director Mel Stuart used newsreel footage, amateur films and interviews with witnesses. You follow Kennedy's arrival in Dallas, the shooting, the arrest of Lee Harvey Oswald, his death and the funeral. The film was made a year after the assassination and still feels raw. It was nominated for an Oscar.",
+"onderwerp_en": "The assassination of John F. Kennedy",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis",
+"politiek"
+]
+},
+{
+"id": "fVHHIG-WWTw",
+"titel": "The Eleanor Roosevelt Story",
+"jaar": 1965,
+"lijst": "docu",
+"genre": "mensen/politiek",
+"onderwerp": "Eleanor Roosevelt",
+"beschrijving": "Richard Kaplan vertelt haar leven met archiefbeelden: haar eenzame jeugd, haar huwelijk met Franklin D. Roosevelt en haar werk als first lady. Na de dood van haar man werd ze een van de opstellers van de Universele Verklaring van de Rechten van de Mens. Dichter Archibald MacLeish schreef en las de tekst. Het is een warm en bewonderend portret.",
+"duur": 91,
+"taal": "Engels",
+"kort": "Een portret van Eleanor Roosevelt, van verlegen meisje tot een van de invloedrijkste vrouwen van de twintigste eeuw. De film won een Oscar.",
+"kort_en": "A portrait of Eleanor Roosevelt, from shy girl to one of the most influential women of the twentieth century. The film won an Oscar.",
+"beschrijving_en": "Richard Kaplan tells her life through archive footage: her lonely childhood, her marriage to Franklin D. Roosevelt and her work as First Lady. After her husband's death she helped draft the Universal Declaration of Human Rights. Poet Archibald MacLeish wrote and read the narration. It is a warm and admiring portrait.",
+"onderwerp_en": "Eleanor Roosevelt",
+"taal_en": "English",
+"onderwerpen": [
+"politiek"
+]
+},
+{
+"id": "g2_vmVj_Tmg",
+"titel": "The Battle of the Bulge... The Brave Rifles",
+"jaar": 1965,
+"lijst": "docu",
+"genre": "geschiedenis/oorlog",
+"onderwerp": "Het Ardennenoffensief",
+"beschrijving": "De film vertelt met archiefbeelden hoe de Duitsers in de sneeuw de Amerikaanse linies doorbraken en hoe Bastogne werd omsingeld. Kaarten laten zien hoe de strijd verliep, tot de geallieerden het tij keerden. De film werd genomineerd voor een Oscar. Hij is helder en sober, zonder veel opsmuk.",
+"duur": 51,
+"taal": "Engels",
+"kort": "Een documentaire over het Ardennenoffensief van december 1944, het laatste grote Duitse offensief in het westen.",
+"kort_en": "A documentary about the Battle of the Bulge in December 1944, the last major German offensive in the west.",
+"beschrijving_en": "Using archive footage, the film tells how the Germans broke through the American lines in the snow and how Bastogne was surrounded. Maps show how the battle unfolded until the Allies turned the tide. The film was nominated for an Oscar. It is clear and sober, without much embellishment.",
+"onderwerp_en": "The Battle of the Bulge",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis"
+]
+},
+{
+"id": "vLEScfP6ugM",
+"titel": "Let My People Go: The Story of Israel",
+"jaar": 1965,
+"lijst": "docu",
+"genre": "geschiedenis/politiek",
+"onderwerp": "De stichting van Israël",
+"beschrijving": "Marshall Flaum en producent David L. Wolper beginnen bij de vervolging van Joden in Europa en het ontstaan van het zionisme. Daarna volgen de Holocaust, de vluchtelingenschepen naar Palestina en de oorlog van 1948. Het perspectief is duidelijk dat van de Israëlische kant. De film werd genomineerd voor een Oscar.",
+"duur": 52,
+"taal": "Engels",
+"kort": "Een documentaire over de geschiedenis van het Joodse volk en de stichting van de staat Israël in 1948.",
+"kort_en": "A documentary about the history of the Jewish people and the founding of the state of Israel in 1948.",
+"beschrijving_en": "Marshall Flaum and producer David L. Wolper start with the persecution of Jews in Europe and the rise of Zionism. Then come the Holocaust, the refugee ships to Palestine and the 1948 war. The perspective is clearly that of the Israeli side. The film was nominated for an Oscar.",
+"onderwerp_en": "The founding of Israel",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis",
+"politiek"
+]
+},
+{
+"id": "QUMqop7JSlI",
+"titel": "Helicopter Canada",
+"jaar": 1966,
+"lijst": "docu",
+"genre": "natuur",
+"onderwerp": "Canada vanuit de lucht",
+"beschrijving": "Het National Film Board of Canada liet een helikopter van de Atlantische kust naar de Stille Oceaan vliegen. Onderweg zie je steden, bergen, prairies, ijs en mensen die zwaaien. Een lichte, soms grappige verteller praat het geheel aan elkaar. De film werd genomineerd voor een Oscar.",
+"duur": 50,
+"taal": "Engels",
+"kort": "Een vrolijke vlucht per helikopter over heel Canada, gemaakt voor het honderdjarig bestaan van het land.",
+"kort_en": "A cheerful helicopter flight across all of Canada, made for the country's centennial.",
+"beschrijving_en": "The National Film Board of Canada flew a helicopter from the Atlantic coast to the Pacific. Along the way you see cities, mountains, prairies, ice and people waving. A light, sometimes funny narrator ties it all together. The film was nominated for an Oscar.",
+"onderwerp_en": "Canada from the air",
+"taal_en": "English",
+"onderwerpen": [
+"natuur"
+]
+},
+{
+"id": "UQvl2l6AV_E",
+"titel": "The Anderson Platoon",
+"jaar": 1967,
+"lijst": "docu",
+"genre": "geschiedenis/oorlog",
+"onderwerp": "Een Amerikaans peloton in Vietnam",
+"beschrijving": "Schoendoerffer had zelf als Franse legercameraman in Indochina gevochten. Hij kijkt nuchter naar de soldaten: jong, wit en zwart door elkaar, uitgeput door patrouilles, regen en vuurgevechten. Er wordt niet gepreekt, je ziet vooral hoe het is. Volgens de uploader is dit de originele versie, niet de ingekorte Amerikaanse.",
+"duur": 63,
+"taal": "Frans en Engels",
+"kort": "Pierre Schoendoerffer volgde zes weken lang een Amerikaans peloton in Vietnam onder leiding van luitenant Joseph Anderson. De film won een Oscar.",
+"kort_en": "Pierre Schoendoerffer followed an American platoon in Vietnam for six weeks, led by Lieutenant Joseph Anderson. The film won an Oscar.",
+"beschrijving_en": "Schoendoerffer had himself fought as a French army cameraman in Indochina. He looks at the soldiers matter-of-factly: young, Black and white side by side, exhausted by patrols, rain and firefights. There is no preaching; you mainly see what it is like. According to the uploader, this is the original version rather than the shortened American one.",
+"onderwerp_en": "An American platoon in Vietnam",
+"taal_en": "French and English",
+"onderwerpen": [
+"geschiedenis"
+]
+},
+{
+"id": "X4A3HDcbP-U",
+"titel": "A Time for Burning",
+"jaar": 1966,
+"lijst": "docu",
+"genre": "maatschappij/geschiedenis",
+"onderwerp": "Rassenscheiding in een kerk in Omaha",
+"beschrijving": "Dominee Bill Youngdahl wil een paar leden van zijn lutherse kerk laten kennismaken met zwarte lutheranen. Het plan leidt tot felle discussies, en de camera is erbij in vergaderingen en huiskamers. Een jonge zwarte kapper, Ernie Chambers, zegt hem onomwonden wat hij ervan vindt. De film werd genomineerd voor een Oscar en staat op het kanaal van de lutherse kerk.",
+"duur": 56,
+"taal": "Engels",
+"kort": "Een witte dominee in Omaha probeert zijn gemeente in contact te brengen met een zwarte kerk vlakbij, en stuit op verzet.",
+"kort_en": "A white pastor in Omaha tries to bring his congregation into contact with a nearby Black church, and meets resistance.",
+"beschrijving_en": "Pastor Bill Youngdahl wants a few members of his Lutheran church to meet Black Lutherans. The plan leads to heated debates, and the camera is there in meetings and living rooms. A young Black barber, Ernie Chambers, tells him bluntly what he thinks. The film was nominated for an Oscar and is on the Lutheran church's channel.",
+"onderwerp_en": "Segregation in a church in Omaha",
+"taal_en": "English",
+"onderwerpen": [
+"maatschappij",
+"geschiedenis"
+]
+},
+{
+"id": "VnSHEiptgsc",
+"titel": "Journey into Self",
+"jaar": 1968,
+"lijst": "docu",
+"genre": "mensen/wetenschap",
+"onderwerp": "Een groepstherapie met Carl Rogers",
+"beschrijving": "Rogers en Richard Farson brachten acht mensen een weekend samen om openhartig over zichzelf te praten. De film laat fragmenten zien uit zestien uur gesprek, waarin deelnemers zich steeds verder openstellen. Het was een van de eerste keren dat zo'n sessie werd gefilmd. Het is eenvoudig gemaakt, maar soms erg ontroerend.",
+"duur": 45,
+"taal": "Engels",
+"kort": "Psycholoog Carl Rogers leidt een groep van acht onbekenden in een intensieve gespreksgroep. De film won een Oscar.",
+"kort_en": "Psychologist Carl Rogers leads a group of eight strangers in an intensive encounter group. The film won an Oscar.",
+"beschrijving_en": "Rogers and Richard Farson brought eight people together for a weekend to talk openly about themselves. The film shows excerpts from sixteen hours of conversation, in which participants open up more and more. It was one of the first times such a session was filmed. It is simply made, but at times very moving.",
+"onderwerp_en": "A group therapy session with Carl Rogers",
+"taal_en": "English",
+"onderwerpen": [
+"wetenschap"
+]
+},
+{
+"id": "N0fl3v9SAac",
+"titel": "The Legendary Champions",
+"jaar": 1968,
+"lijst": "docu",
+"genre": "sport/geschiedenis",
+"onderwerp": "Zwaargewichtboksers 1882-1929",
+"beschrijving": "De film gebruikt zeldzame beelden van oude gevechten, sommige meer dan honderd jaar oud. Je ziet onder anderen Jack Johnson, Jess Willard en Jack Dempsey. Een verteller plaatst de gevechten in hun tijd. De film werd genomineerd voor een Oscar.",
+"duur": 77,
+"taal": "Engels",
+"kort": "Een geschiedenis van de zwaargewichtkampioenen van het boksen, van John L. Sullivan tot Gene Tunney.",
+"kort_en": "A history of boxing's heavyweight champions, from John L. Sullivan to Gene Tunney.",
+"beschrijving_en": "The film uses rare footage of old fights, some more than a hundred years old. You see Jack Johnson, Jess Willard and Jack Dempsey, among others. A narrator places the fights in their time. The film was nominated for an Oscar.",
+"onderwerp_en": "Heavyweight boxers 1882-1929",
+"taal_en": "English",
+"onderwerpen": [
+"sport",
+"geschiedenis"
+]
+},
+{
+"id": "0pibqRPi8Bo",
+"titel": "In the Year of the Pig",
+"jaar": 1968,
+"lijst": "docu",
+"genre": "politiek/geschiedenis",
+"onderwerp": "De Vietnamoorlog",
+"beschrijving": "De film heeft geen verteller. De Antonio monteert archiefbeelden en interviews met politici, militairen en deskundigen zo dat de tegenspraak vanzelf zichtbaar wordt. Hij gaat terug tot de Franse koloniale oorlog en de rol van Ho Chi Minh. De film was zeer kritisch en werd genomineerd voor een Oscar.",
+"duur": 105,
+"taal": "Engels",
+"kort": "Emile de Antonio laat zien hoe de Verenigde Staten in de oorlog in Vietnam verstrikt raakten, terwijl die oorlog nog volop bezig was.",
+"kort_en": "Emile de Antonio shows how the United States became entangled in the Vietnam War, while that war was still raging.",
+"beschrijving_en": "The film has no narrator. De Antonio edits archive footage and interviews with politicians, military men and experts so that the contradictions become visible on their own. He goes back to the French colonial war and the role of Ho Chi Minh. The film was highly critical and was nominated for an Oscar.",
+"onderwerp_en": "The Vietnam War",
+"taal_en": "English",
+"onderwerpen": [
+"politiek",
+"geschiedenis"
+]
+},
+{
+"id": "cOVOfIsLS1s",
+"titel": "Jack Johnson",
+"jaar": 1970,
+"lijst": "docu",
+"genre": "sport/geschiedenis",
+"onderwerp": "Bokser Jack Johnson",
+"beschrijving": "Johnson won de titel in 1908 en werd daarna fel gehaat door het witte Amerika, ook om zijn relaties met witte vrouwen. De film toont zijn gevechten, zijn rechtszaak en zijn vlucht naar Europa. Acteur Brock Peters spreekt Johnsons eigen woorden in. Deze kopie is gemaakt van oude filmrollen; het geluid begint pas na ruim drie minuten.",
+"duur": 90,
+"taal": "Engels",
+"kort": "Een portret van Jack Johnson, de eerste zwarte wereldkampioen boksen bij de zwaargewichten, met muziek van Miles Davis.",
+"kort_en": "A portrait of Jack Johnson, the first Black world heavyweight boxing champion, with music by Miles Davis.",
+"beschrijving_en": "Johnson won the title in 1908 and was then fiercely hated by white America, partly for his relationships with white women. The film shows his fights, his trial and his flight to Europe. Actor Brock Peters voices Johnson's own words. This copy was made from old film reels; the sound only starts after a little over three minutes.",
+"onderwerp_en": "Boxer Jack Johnson",
+"taal_en": "English",
+"onderwerpen": [
+"sport",
+"geschiedenis"
+]
+},
+{
+"id": "rZj-an7CEuU",
+"titel": "King: A Filmed Record... Montgomery to Memphis",
+"jaar": 1970,
+"lijst": "docu",
+"genre": "geschiedenis/politiek",
+"onderwerp": "Martin Luther King",
+"beschrijving": "De film volgt Kings strijd van 1955 tot 1968, met de marsen in Birmingham en Selma en zijn toespraak in Washington. Tussendoor lezen bekende acteurs teksten voor, zoals Paul Newman, Harry Belafonte en James Earl Jones. De film werd in 1970 één avond in duizend Amerikaanse bioscopen vertoond. Hij werd genomineerd voor een Oscar.",
+"duur": 174,
+"taal": "Engels",
+"kort": "Een lange film over Martin Luther King, van de busboycot in Montgomery tot zijn dood in Memphis, vrijwel volledig uit journaalbeelden.",
+"kort_en": "A long film about Martin Luther King, from the Montgomery bus boycott to his death in Memphis, made almost entirely from newsreel footage.",
+"beschrijving_en": "The film follows King's struggle from 1955 to 1968, with the marches in Birmingham and Selma and his speech in Washington. In between, well-known actors read texts, including Paul Newman, Harry Belafonte and James Earl Jones. In 1970 the film was shown for one night in a thousand American cinemas. It was nominated for an Oscar.",
+"onderwerp_en": "Martin Luther King",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis",
+"politiek"
 ]
 }
 ]
