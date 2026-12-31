@@ -1,5 +1,5 @@
 {
-"versie": "2026-12-30 08:32",
+"versie": "2026-12-31 08:31",
 "bron": "FMT Documentaires en FMT Muziekdocs (Erwin Blom), aangevuld met de beste docu-lijsten van o.a. Volkskrant, Letterboxd en BFI",
 "docs": [
 {
@@ -10017,15 +10017,15 @@
 "beschrijving": "Walon Green combineert echte natuuropnames van mieren, sprinkhanen en termieten met een gespeelde verteller, 'dr. Nils Hellstrom'. Die presenteert het als een horrorverhaal: de insecten zijn sterker, slimmer georganiseerd en wachten hun tijd af. Het is half documentaire, half satire. De film won een Oscar.",
 "duur": 90,
 "taal": "Engels",
+"onderwerpen": [
+"natuur",
+"wetenschap"
+],
 "kort": "Een verzonnen wetenschapper waarschuwt dat insecten de mens zullen overleven en de aarde overnemen, met spectaculaire close-ups.",
 "kort_en": "A fictional scientist warns that insects will outlive humanity and take over the earth, with spectacular close-ups.",
 "beschrijving_en": "Walon Green combines real nature footage of ants, locusts and termites with a staged narrator, 'Dr Nils Hellstrom'. He presents it as a horror story: the insects are stronger, better organised and biding their time. It is half documentary, half satire. The film won an Oscar.",
 "onderwerp_en": "Insects",
-"taal_en": "English",
-"onderwerpen": [
-"natuur",
-"wetenschap"
-]
+"taal_en": "English"
 },
 {
 "id": "JXxp3g8GlvA",
@@ -10037,14 +10037,14 @@
 "beschrijving": "Brown, bekend van de surffilm The Endless Summer, volgt onder anderen kampioen Mert Lawwill en offroadcoureur Malcolm Smith. Acteur Steve McQueen, die de film mede betaalde, rijdt zelf mee. De film zit vol vrolijke slow motion en laat vooral het plezier van het rijden zien. De film werd genomineerd voor een Oscar.",
 "duur": 89,
 "taal": "Engels",
+"onderwerpen": [
+"sport"
+],
 "kort": "Bruce Brown laat de wereld van het motorracen zien, van crossers in de woestijn tot coureurs op de baan, met Steve McQueen.",
 "kort_en": "Bruce Brown shows the world of motorcycle racing, from desert racers to track riders, featuring Steve McQueen.",
 "beschrijving_en": "Brown, known for the surf film The Endless Summer, follows champion Mert Lawwill and off-road racer Malcolm Smith, among others. Actor Steve McQueen, who helped fund the film, rides along himself. The film is full of cheerful slow motion and above all shows the joy of riding. The film was nominated for an Oscar.",
 "onderwerp_en": "Motorcycle racing",
-"taal_en": "English",
-"onderwerpen": [
-"sport"
-]
+"taal_en": "English"
 },
 {
 "id": "sHE9lLjUpuM",
@@ -10056,15 +10056,15 @@
 "beschrijving": "Brico dirigeerde in de jaren dertig orkesten in Berlijn en New York, maar kreeg als vrouw daarna nauwelijks nog kansen. Zangeres Judy Collins was ooit haar pianoleerling. In de film vertelt Brico openhartig over haar carrière en de vooroordelen die ze tegenkwam. Hij werd een symbool van de vrouwenbeweging van de jaren zeventig. De film werd genomineerd voor een Oscar.",
 "duur": 57,
 "taal": "Engels",
+"onderwerpen": [
+"muziek"
+],
+"muziekgenre": "wereld",
 "kort": "Judy Collins en Jill Godmilow maakten een portret van Antonia Brico, een van de eerste vrouwelijke dirigenten met internationale faam.",
 "kort_en": "Judy Collins and Jill Godmilow made a portrait of Antonia Brico, one of the first internationally known female conductors.",
 "beschrijving_en": "Brico conducted orchestras in Berlin and New York in the 1930s, but as a woman she hardly got any chances afterwards. Singer Judy Collins was once her piano pupil. In the film Brico talks frankly about her career and the prejudice she met. It became a symbol of the 1970s women's movement. The film was nominated for an Oscar.",
 "onderwerp_en": "Conductor Antonia Brico",
-"taal_en": "English",
-"onderwerpen": [
-"muziek"
-],
-"muziekgenre": "wereld"
+"taal_en": "English"
 },
 {
 "id": "RLula26PHLI",
@@ -10076,14 +10076,14 @@
 "beschrijving": "De film laat werk zien van schilders en beeldhouwers van het kubisme tot het abstract expressionisme. Kunstenaars en kenners vertellen over wat ze wilden bereiken en waarom het publiek het vaak niet begreep. Het is een rustige, ouderwetse kunstfilm. De film werd genomineerd voor een Oscar.",
 "duur": 100,
 "taal": "Engels",
+"onderwerpen": [
+"kunst"
+],
 "kort": "Herbert Kline maakte een film over de moderne kunst van de twintigste eeuw en de kunstenaars die haar vormgaven.",
 "kort_en": "Herbert Kline made a film about twentieth-century modern art and the artists who shaped it.",
 "beschrijving_en": "The film shows work by painters and sculptors from Cubism to Abstract Expressionism. Artists and experts talk about what they wanted to achieve and why the public often did not understand it. It is a calm, old-fashioned art film. The film was nominated for an Oscar.",
 "onderwerp_en": "Modern art",
-"taal_en": "English",
-"onderwerpen": [
-"kunst"
-]
+"taal_en": "English"
 },
 {
 "id": "ViFmRQx66Xg",
@@ -10095,14 +10095,14 @@
 "beschrijving": "De film volgt de tocht van Miura en zijn grote expeditie naar de hellingen van de Everest. Onderweg komen zes sherpa's om in de Khumbu-ijsval, wat de expeditie zwaar treft. De afdaling zelf, met een parachute op zijn rug om af te remmen, is adembenemend gefilmd. Miura's dagboek wordt voorgelezen als verteltekst.",
 "duur": 83,
 "taal": "Engels",
+"onderwerpen": [
+"sport"
+],
 "kort": "De Japanse skiër Yuichiro Miura probeerde in 1970 van de Mount Everest af te skiën. De film won een Oscar.",
 "kort_en": "Japanese skier Yuichiro Miura tried to ski down Mount Everest in 1970. The film won an Oscar.",
 "beschrijving_en": "The film follows Miura's journey and his large expedition to the slopes of Everest. On the way, six Sherpas are killed in the Khumbu Icefall, which hits the expedition hard. The descent itself, with a parachute on his back to slow him down, is breathtakingly filmed. Miura's diary is read as the narration.",
 "onderwerp_en": "Yuichiro Miura on Mount Everest",
-"taal_en": "English",
-"onderwerpen": [
-"sport"
-]
+"taal_en": "English"
 },
 {
 "id": "owtC7BY3P7s",
@@ -10114,15 +10114,15 @@
 "beschrijving": "Walter Parkes en Keith Critchlow filmden de Californische afdeling van de National Socialist White People's Party en haar leider Allen Vincent. Je ziet bijeenkomsten, trainingen en gezinnen die hun kinderen opvoeden in haat. De makers geven geen commentaar en laten de leden zelf praten. De film werd genomineerd voor een Oscar.",
 "duur": 55,
 "taal": "Engels",
+"onderwerpen": [
+"politiek",
+"maatschappij"
+],
 "kort": "Een kijkje in een groep Amerikaanse neonazi's in Californië in de jaren zeventig.",
 "kort_en": "A look inside a group of American neo-Nazis in California in the 1970s.",
 "beschrijving_en": "Walter Parkes and Keith Critchlow filmed the California branch of the National Socialist White People's Party and its leader Allen Vincent. You see meetings, training sessions and families raising their children in hatred. The makers offer no commentary and let the members speak for themselves. The film was nominated for an Oscar.",
 "onderwerp_en": "Neo-Nazis in California",
-"taal_en": "English",
-"onderwerpen": [
-"politiek",
-"maatschappij"
-]
+"taal_en": "English"
 },
 {
 "id": "4c3gdb9vO4w",
@@ -10134,14 +10134,14 @@
 "beschrijving": "De film laat zien hoe het hart pompt, hoe cellen werken en hoe zintuigen prikkels opvangen, met beelden die toen nieuw waren. Een verteller legt uit wat je ziet. Het was een groot succes op de Amerikaanse televisie. De film werd genomineerd voor een Oscar.",
 "duur": 50,
 "taal": "Engels",
+"onderwerpen": [
+"wetenschap"
+],
 "kort": "Een special van National Geographic neemt je met camera's en microscopen mee in het menselijk lichaam.",
 "kort_en": "A National Geographic special takes you inside the human body with cameras and microscopes.",
 "beschrijving_en": "The film shows how the heart pumps, how cells work and how the senses pick up stimuli, with images that were new at the time. A narrator explains what you are seeing. It was a big success on American television. The film was nominated for an Oscar.",
 "onderwerp_en": "The human body",
-"taal_en": "English",
-"onderwerpen": [
-"wetenschap"
-]
+"taal_en": "English"
 },
 {
 "id": "wma61_wfHqg",
@@ -10153,14 +10153,14 @@
 "beschrijving": "Donald Brittain en John Kramer van het National Film Board of Canada reizen langs de plekken waar Lowry woonde, van Engeland tot Mexico en Canada. Acteur Richard Burton leest passages uit zijn werk en brieven. Vrienden en familie vertellen over zijn genie en zijn zelfdestructie. De film werd genomineerd voor een Oscar.",
 "duur": 100,
 "taal": "Engels",
+"onderwerpen": [
+"kunst"
+],
 "kort": "Een portret van Malcolm Lowry, de schrijver van Under the Volcano, die zijn hele leven met alcohol worstelde.",
 "kort_en": "A portrait of Malcolm Lowry, author of Under the Volcano, who struggled with alcohol all his life.",
 "beschrijving_en": "Donald Brittain and John Kramer of the National Film Board of Canada travel to the places where Lowry lived, from England to Mexico and Canada. Actor Richard Burton reads passages from his work and letters. Friends and family talk about his genius and his self-destruction. The film was nominated for an Oscar.",
 "onderwerp_en": "Writer Malcolm Lowry",
-"taal_en": "English",
-"onderwerpen": [
-"kunst"
-]
+"taal_en": "English"
 },
 {
 "id": "ZYKAZRXN1ZI",
@@ -10172,14 +10172,14 @@
 "beschrijving": "De school leidde dansers op als Nijinsky, Nureyev en Baryshnikov. Je volgt kinderen bij de toelating, de strenge lessen en de voorbereiding op hun eerste optredens. Het was een zeldzame blik achter de schermen in de Sovjet-Unie. De film werd genomineerd voor een Oscar.",
 "duur": 92,
 "taal": "Engels",
+"onderwerpen": [
+"kunst"
+],
 "kort": "Een film over de leerlingen van de beroemde Kirov-balletschool in Leningrad, verteld door prinses Grace van Monaco.",
 "kort_en": "A film about the pupils of the famous Kirov ballet school in Leningrad, narrated by Princess Grace of Monaco.",
 "beschrijving_en": "The school trained dancers such as Nijinsky, Nureyev and Baryshnikov. You follow children through admission, the strict lessons and the preparation for their first performances. It was a rare look behind the scenes in the Soviet Union. The film was nominated for an Oscar.",
 "onderwerp_en": "The Kirov ballet school",
-"taal_en": "English",
-"onderwerpen": [
-"kunst"
-]
+"taal_en": "English"
 },
 {
 "id": "DwCj0wpRW7g",
@@ -10191,14 +10191,14 @@
 "beschrijving": "Je ziet de artiesten, dierentemmers en werklui achter de tent, en het harde leven van steeds opbouwen en afbreken. Ze vertellen over hun liefde voor het vak en de onzekerheid ervan. Er is weinig glamour, maar veel vakmanschap. De film werd genomineerd voor een Oscar.",
 "duur": 57,
 "taal": "Engels",
+"onderwerpen": [
+"kunst"
+],
 "kort": "Het National Film Board of Canada reist een zomer mee met een klein circus dat door het Canadese platteland trekt.",
 "kort_en": "The National Film Board of Canada spends a summer with a small circus touring rural Canada.",
 "beschrijving_en": "You see the performers, animal trainers and workers behind the big top, and the hard life of constantly setting up and taking down. They talk about their love for the trade and its uncertainty. There is little glamour, but a lot of craft. The film was nominated for an Oscar.",
 "onderwerp_en": "A travelling circus in Canada",
-"taal_en": "English",
-"onderwerpen": [
-"kunst"
-]
+"taal_en": "English"
 },
 {
 "id": "74gvcvXlgnM",
@@ -10210,15 +10210,15 @@
 "beschrijving": "Julia Reichert, Jim Klein en Miles Mogulescu interviewden Kate Hyndman, Stella Nowicki en Sylvia Woods. Hun verhalen worden afgewisseld met archiefbeelden van stakingen en demonstraties uit de crisisjaren. De vrouwen zijn geestig, strijdbaar en nog altijd overtuigd. De film werd genomineerd voor een Oscar.",
 "duur": 51,
 "taal": "Engels",
+"onderwerpen": [
+"geschiedenis",
+"maatschappij"
+],
 "kort": "Drie vrouwen vertellen hoe ze in de jaren dertig in Chicago vochten voor de rechten van arbeiders.",
 "kort_en": "Three women tell how they fought for workers' rights in Chicago in the 1930s.",
 "beschrijving_en": "Julia Reichert, Jim Klein and Miles Mogulescu interviewed Kate Hyndman, Stella Nowicki and Sylvia Woods. Their stories alternate with archive footage of strikes and demonstrations from the Depression years. The women are witty, combative and still convinced. The film was nominated for an Oscar.",
 "onderwerp_en": "Women in the labour movement",
-"taal_en": "English",
-"onderwerpen": [
-"geschiedenis",
-"maatschappij"
-]
+"taal_en": "English"
 },
 {
 "id": "upgWiRxMx2U",
@@ -10230,15 +10230,15 @@
 "beschrijving": "Arnold Shapiro filmde het programma in de Rahway State Prison in New Jersey. De gevangenen schreeuwen, dreigen en vertellen zonder omwegen hoe het leven achter de tralies is. Acteur Peter Falk presenteert. De aanpak werd later veel bekritiseerd, omdat onderzoek liet zien dat hij niet werkt. Dit is de originele, onverkorte versie.",
 "duur": 53,
 "taal": "Engels",
+"onderwerpen": [
+"maatschappij",
+"truecrime"
+],
 "kort": "Zeventien jonge criminelen bezoeken een zware gevangenis, waar levenslang gestraften hen proberen af te schrikken. De film won een Oscar.",
 "kort_en": "Seventeen young offenders visit a tough prison, where lifers try to scare them off crime. The film won an Oscar.",
 "beschrijving_en": "Arnold Shapiro filmed the programme at Rahway State Prison in New Jersey. The inmates shout, threaten and describe bluntly what life behind bars is like. Actor Peter Falk presents. The approach was later widely criticised, as research showed it does not work. This is the original, uncut version.",
 "onderwerp_en": "Teenagers visiting a prison",
-"taal_en": "English",
-"onderwerpen": [
-"maatschappij",
-"truecrime"
-]
+"taal_en": "English"
 },
 {
 "id": "CrDz913qGSc",
@@ -10250,14 +10250,14 @@
 "beschrijving": "Lamorisse, de maker van De rode ballon, kwam in 1970 om bij een helikopterongeluk tijdens de opnames. Zijn vrouw en zoon maakten de film af. Je vliegt over woestijnen, bergen, moskeeën en dorpen, terwijl een verteller de winden laat spreken. De film werd genomineerd voor een Oscar. Deze upload heeft Engelse ondertitels.",
 "duur": 79,
 "taal": "Perzisch (Engelse ondertitels)",
+"onderwerpen": [
+"natuur"
+],
 "kort": "Albert Lamorisse filmde Iran vanuit een helikopter, gezien als de reis van de winden over het land.",
 "kort_en": "Albert Lamorisse filmed Iran from a helicopter, seen as the journey of the winds across the country.",
 "beschrijving_en": "Lamorisse, the maker of The Red Balloon, was killed in a helicopter crash during filming in 1970. His wife and son completed the film. You fly over deserts, mountains, mosques and villages, while a narrator gives the winds a voice. The film was nominated for an Oscar. This upload has English subtitles.",
 "onderwerp_en": "Iran from the air",
-"taal_en": "Persian (English subtitles)",
-"onderwerpen": [
-"natuur"
-]
+"taal_en": "Persian (English subtitles)"
 },
 {
 "id": "PGNcpL0ahKw",
@@ -10269,14 +10269,14 @@
 "beschrijving": "De Roots lieten zien hoe termieten met miljoenen tegelijk hun torens van klei bouwen en koelen. Ook de dieren rond de heuvel komen langs, zoals een spugende cobra. Het was baanbrekend natuurfilmwerk. De film werd genomineerd voor een Oscar.",
 "duur": 56,
 "taal": "Engels",
+"onderwerpen": [
+"natuur"
+],
 "kort": "Alan en Joan Root filmden het leven in een termietenheuvel in Kenia, verteld door Orson Welles.",
 "kort_en": "Alan and Joan Root filmed life inside a termite mound in Kenya, narrated by Orson Welles.",
 "beschrijving_en": "The Roots showed how termites, millions at a time, build and cool their towers of clay. The animals around the mound appear too, such as a spitting cobra. It was groundbreaking wildlife filmmaking. The film was nominated for an Oscar.",
 "onderwerp_en": "Termites in Africa",
-"taal_en": "English",
-"onderwerpen": [
-"natuur"
-]
+"taal_en": "English"
 },
 {
 "id": "pa75V-tdBko",
@@ -10288,15 +10288,15 @@
 "beschrijving": "Terwijl de mannen de fabrieken bezetten, organiseerden hun vrouwen, zussen en dochters de Women's Emergency Brigade. Ze brachten eten, vormden menselijke ketens en sloegen ramen in toen de politie traangas gebruikte. Veertig jaar later vertellen ze er trots over, tussen archiefbeelden door. De film werd genomineerd voor een Oscar.",
 "duur": 45,
 "taal": "Engels",
+"onderwerpen": [
+"geschiedenis",
+"maatschappij"
+],
 "kort": "Vrouwen vertellen hoe ze in 1936 en 1937 de grote bezettingsstaking bij General Motors in Flint steunden.",
 "kort_en": "Women tell how they supported the great sit-down strike at General Motors in Flint in 1936 and 1937.",
 "beschrijving_en": "While the men occupied the factories, their wives, sisters and daughters organised the Women's Emergency Brigade. They brought food, formed human chains and smashed windows when the police used tear gas. Forty years later they talk about it proudly, between archive footage. The film was nominated for an Oscar.",
 "onderwerp_en": "The Flint sit-down strike",
-"taal_en": "English",
-"onderwerpen": [
-"geschiedenis",
-"maatschappij"
-]
+"taal_en": "English"
 },
 {
 "id": "t25WNHkaURk",
@@ -10308,14 +10308,14 @@
 "beschrijving": "De sporters komen uit verschillende landen en sporten, en je ziet hun training thuis en hun wedstrijden in Canada. De film draait niet alleen om winnen, maar ook om de druk en de twijfel. Hij is mooi gefilmd, met veel slow motion. De film werd genomineerd voor een Oscar.",
 "duur": 89,
 "taal": "Engels",
+"onderwerpen": [
+"sport"
+],
 "kort": "Het National Film Board of Canada volgt acht atleten op weg naar de Commonwealth Games van 1978 in Edmonton.",
 "kort_en": "The National Film Board of Canada follows eight athletes on their way to the 1978 Commonwealth Games in Edmonton.",
 "beschrijving_en": "The athletes come from different countries and sports, and you see their training at home and their competitions in Canada. The film is not only about winning, but also about pressure and doubt. It is beautifully shot, with lots of slow motion. The film was nominated for an Oscar.",
 "onderwerp_en": "The 1978 Commonwealth Games",
-"taal_en": "English",
-"onderwerpen": [
-"sport"
-]
+"taal_en": "English"
 },
 {
 "id": "ExL8G0iSS7o",
@@ -10327,15 +10327,15 @@
 "beschrijving": "Glenn Silber en Barry Alexander Brown laten zien hoe de protesten van 1963 tot 1970 steeds heftiger werden. Ze combineren archiefbeelden van demonstraties en rellen met interviews met studenten, agenten en politici. Het eindpunt is de aanslag op een universiteitsgebouw in 1970, waarbij een onderzoeker omkwam. De film werd genomineerd voor een Oscar.",
 "duur": 100,
 "taal": "Engels",
+"onderwerpen": [
+"geschiedenis",
+"politiek"
+],
 "kort": "Een film over het protest tegen de Vietnamoorlog in de universiteitsstad Madison, Wisconsin, dat uitliep op een bomaanslag.",
 "kort_en": "A film about the protest against the Vietnam War in the university town of Madison, Wisconsin, which ended in a bombing.",
 "beschrijving_en": "Glenn Silber and Barry Alexander Brown show how the protests grew more intense from 1963 to 1970. They combine archive footage of demonstrations and riots with interviews with students, police officers and politicians. The end point is the 1970 bombing of a university building, which killed a researcher. The film was nominated for an Oscar.",
 "onderwerp_en": "Protest against the Vietnam War in Madison",
-"taal_en": "English",
-"onderwerpen": [
-"geschiedenis",
-"politiek"
-]
+"taal_en": "English"
 },
 {
 "id": "TSW8uoPdmNw",
@@ -10347,14 +10347,14 @@
 "beschrijving": "John Roebling ontwierp de brug, maar stierf voordat de bouw begon. Zijn zoon Washington nam het over en raakte zelf verlamd door caissonziekte, waarna zijn vrouw Emily een grote rol kreeg. Burns gebruikt oude foto's, tekeningen en interviews, de stijl waarmee hij later beroemd werd. De film werd genomineerd voor een Oscar. Hij staat op het officiële kanaal van Ken Burns.",
 "duur": 59,
 "taal": "Engels",
+"onderwerpen": [
+"geschiedenis"
+],
 "kort": "De eerste film van Ken Burns vertelt het verhaal van de bouw van de Brooklyn Bridge in New York.",
 "kort_en": "Ken Burns's first film tells the story of how the Brooklyn Bridge in New York was built.",
 "beschrijving_en": "John Roebling designed the bridge but died before construction began. His son Washington took over and was himself paralysed by caisson disease, after which his wife Emily played a major role. Burns uses old photographs, drawings and interviews, the style that later made him famous. The film was nominated for an Oscar. It is on Ken Burns's official channel.",
 "onderwerp_en": "Building the Brooklyn Bridge",
-"taal_en": "English",
-"onderwerpen": [
-"geschiedenis"
-]
+"taal_en": "English"
 },
 {
 "id": "3TfdgEu6lv4",
@@ -10366,14 +10366,14 @@
 "beschrijving": "Caldicott reisde in de jaren zeventig en tachtig de wereld rond om te waarschuwen voor een kernoorlog. Mary Benjamin volgt haar bij lezingen en thuis met haar gezin. Meryl Streep leidt de film in. De film werd genomineerd voor een Oscar.",
 "duur": 60,
 "taal": "Engels",
+"onderwerpen": [
+"politiek"
+],
 "kort": "Een portret van de Australische kinderarts Helen Caldicott, die campagne voerde tegen kernwapens.",
 "kort_en": "A portrait of the Australian paediatrician Helen Caldicott, who campaigned against nuclear weapons.",
 "beschrijving_en": "In the 1970s and 1980s Caldicott travelled the world to warn of nuclear war. Mary Benjamin follows her at lectures and at home with her family. Meryl Streep introduces the film. The film was nominated for an Oscar.",
 "onderwerp_en": "Activist Helen Caldicott",
-"taal_en": "English",
-"onderwerpen": [
-"politiek"
-]
+"taal_en": "English"
 },
 {
 "id": "xh5nobEMuH0",
@@ -10385,14 +10385,14 @@
 "beschrijving": "Glenn Silber en Tete Vasconcellos laten de geschiedenis van het conflict zien, met beelden van de guerrilla, het leger en de burgers ertussen. Ze vergelijken de Amerikaanse militaire hulp met het begin van de oorlog in Vietnam. De film is duidelijk kritisch op de regering-Reagan. De film werd genomineerd voor een Oscar.",
 "duur": 53,
 "taal": "Engels en Spaans",
+"onderwerpen": [
+"politiek"
+],
 "kort": "Een film over de burgeroorlog in El Salvador en de vraag of de Amerikaanse steun aan de regering een nieuw Vietnam zou worden.",
 "kort_en": "A film about the civil war in El Salvador and whether American support for the government would become another Vietnam.",
 "beschrijving_en": "Glenn Silber and Tete Vasconcellos show the history of the conflict, with footage of the guerrillas, the army and the civilians caught between them. They compare American military aid with the start of the war in Vietnam. The film is clearly critical of the Reagan administration. The film was nominated for an Oscar.",
 "onderwerp_en": "The civil war in El Salvador",
-"taal_en": "English and Spanish",
-"onderwerpen": [
-"politiek"
-]
+"taal_en": "English and Spanish"
 },
 {
 "id": "NrAwOvSpO3Y",
@@ -10404,14 +10404,14 @@
 "beschrijving": "Eric Wilson uit Ottawa verdween in 1980 onderweg in de Verenigde Staten. Omdat de politie weinig deed, zochten zijn ouders zelf en ontdekten ze dat hij was vermoord. Het CBC-programma The Fifth Estate reconstrueert de zaak en laat zien hoe het rechtssysteem tekortschoot.",
 "duur": 87,
 "taal": "Engels",
+"onderwerpen": [
+"truecrime"
+],
 "kort": "Een Canadese tiener verdwijnt tijdens een autorit naar Colorado, en zijn ouders gaan zelf op zoek. De film won een Oscar.",
 "kort_en": "A Canadian teenager disappears during a drive to Colorado, and his parents go looking for him themselves. The film won an Oscar.",
 "beschrijving_en": "Eric Wilson from Ottawa disappeared on the road in the United States in 1980. Because the police did little, his parents searched themselves and found out he had been murdered. The CBC programme The Fifth Estate reconstructs the case and shows how the justice system failed.",
 "onderwerp_en": "The disappearance of Eric Wilson",
-"taal_en": "English",
-"onderwerpen": [
-"truecrime"
-]
+"taal_en": "English"
 },
 {
 "id": "Q_zkn3Ku6Is",
@@ -10423,15 +10423,15 @@
 "beschrijving": "Sturla Gunnarsson van het National Film Board of Canada combineert een gespeeld verhaal met echte interviews met ontslagen managers, hun vrouwen en ontslagadviseurs. Je ziet hoe er een hele industrie is ontstaan rond het netjes ontslaan van mensen. Het is droog, soms bijna komisch. De film werd genomineerd voor een Oscar.",
 "duur": 56,
 "taal": "Engels",
+"onderwerpen": [
+"maatschappij",
+"politiek"
+],
 "kort": "Een gespeelde documentaire over een manager die na twintig jaar ineens wordt ontslagen.",
 "kort_en": "A dramatised documentary about an executive who is suddenly fired after twenty years.",
 "beschrijving_en": "Sturla Gunnarsson of the National Film Board of Canada combines a staged story with real interviews with fired executives, their wives and outplacement consultants. You see how a whole industry has grown up around letting people go neatly. It is dry, at times almost comic. The film was nominated for an Oscar.",
 "onderwerp_en": "Fired executives",
-"taal_en": "English",
-"onderwerpen": [
-"maatschappij",
-"politiek"
-]
+"taal_en": "English"
 },
 {
 "id": "iznLKTUIwGE",
@@ -10443,15 +10443,15 @@
 "beschrijving": "Frank Kaler merkt dat het water van zijn gezin vreemd ruikt en kleurt, en ontdekt dat een nabije stortplaats de oorzaak is. Hij botst met lokale en landelijke ambtenaren die het probleem ontkennen of traineren. Meg Switzgable volgt zijn strijd van dichtbij. De film werd genomineerd voor een Oscar.",
 "duur": 61,
 "taal": "Engels",
+"onderwerpen": [
+"maatschappij",
+"natuur"
+],
 "kort": "Een gezin in New Jersey vecht jarenlang tegen de overheid omdat hun waterput is vervuild door een stortplaats.",
 "kort_en": "A family in New Jersey fights the authorities for years because their water well has been polluted by a landfill.",
 "beschrijving_en": "Frank Kaler notices that his family's water smells and looks strange, and discovers that a nearby landfill is the cause. He clashes with local and federal officials who deny or stall the problem. Meg Switzgable follows his fight up close. The film was nominated for an Oscar.",
 "onderwerp_en": "Polluted drinking water in New Jersey",
-"taal_en": "English",
-"onderwerpen": [
-"maatschappij",
-"natuur"
-]
+"taal_en": "English"
 },
 {
 "id": "fGIuAJcMsFU",
@@ -10463,14 +10463,14 @@
 "beschrijving": "D'Amboise richtte het National Dance Institute op om kinderen uit gewone gezinnen met dans in aanraking te brengen. Emile Ardolino volgt de repetities, met veel energie en humor. De film eindigt met de grote voorstelling. Het is een vrolijke film.",
 "duur": 48,
 "taal": "Engels",
+"onderwerpen": [
+"kunst"
+],
 "kort": "Balletster Jacques d'Amboise leert duizend schoolkinderen in New York dansen voor een grote voorstelling. De film won een Oscar.",
 "kort_en": "Ballet star Jacques d'Amboise teaches a thousand New York schoolchildren to dance for a big show. The film won an Oscar.",
 "beschrijving_en": "D'Amboise founded the National Dance Institute to bring dance to children from ordinary families. Emile Ardolino follows the rehearsals, full of energy and humour. The film ends with the big performance. It is a joyful film.",
 "onderwerp_en": "Jacques d'Amboise and dance lessons",
-"taal_en": "English",
-"onderwerpen": [
-"kunst"
-]
+"taal_en": "English"
 },
 {
 "id": "tTCSfx47R1w",
@@ -10482,14 +10482,14 @@
 "beschrijving": "Richard Kotuk en Ara Chekmayan bezochten instellingen waar jongeren werden opgesloten of vastgebonden. Ze laten ook zien hoe het beter kan, en praten met ouders en behandelaars. Sommige beelden zijn moeilijk om te zien. De film werd genomineerd voor een Oscar. Hij staat op het kanaal van Kotuk.",
 "duur": 57,
 "taal": "Engels",
+"onderwerpen": [
+"maatschappij"
+],
 "kort": "Een film over het gebrek aan goede zorg voor kinderen en jongeren met ernstige psychische problemen in Amerika.",
 "kort_en": "A film about the lack of proper care for children and teenagers with severe mental illness in America.",
 "beschrijving_en": "Richard Kotuk and Ara Chekmayan visited institutions where young people were locked up or restrained. They also show how it can be done better, and talk to parents and carers. Some images are hard to watch. The film was nominated for an Oscar. It is on Kotuk's channel.",
 "onderwerp_en": "Child psychiatry in the US",
-"taal_en": "English",
-"onderwerpen": [
-"maatschappij"
-]
+"taal_en": "English"
 },
 {
 "id": "PlQnJwUn7h4",
@@ -10501,15 +10501,15 @@
 "beschrijving": "Voor veel mensen was de partij in de crisisjaren een manier om te vechten voor werk, gelijke rechten en een betere wereld. De geïnterviewden vertellen ook over de vervolging in de McCarthy-tijd en hun teleurstelling toen de misdaden van Stalin bekend werden. Het is een warm en eerlijk portret. De film werd genomineerd voor een Oscar.",
 "duur": 101,
 "taal": "Engels",
+"onderwerpen": [
+"politiek",
+"geschiedenis"
+],
 "kort": "Julia Reichert en Jim Klein laten gewone Amerikanen vertellen waarom ze in de jaren dertig lid werden van de Communistische Partij.",
 "kort_en": "Julia Reichert and Jim Klein let ordinary Americans explain why they joined the Communist Party in the 1930s.",
 "beschrijving_en": "For many people in the Depression years, the party was a way to fight for jobs, equal rights and a better world. The interviewees also talk about the persecution of the McCarthy era and their disappointment when Stalin's crimes became known. It is a warm and honest portrait. The film was nominated for an Oscar.",
 "onderwerp_en": "American communists",
-"taal_en": "English",
-"onderwerpen": [
-"politiek",
-"geschiedenis"
-]
+"taal_en": "English"
 },
 {
 "id": "nT3luVJCYPE",
@@ -10521,15 +10521,15 @@
 "beschrijving": "Maria Florio en Victoria Mudd laten zien hoe een grensconflict tussen de Hopi en de Navajo werd gebruikt om land vrij te maken voor de mijnbouw. Navajo-families vertellen over het verlies van hun huizen en hun manier van leven. Martin Sheen is de verteller.",
 "duur": 69,
 "taal": "Engels",
+"onderwerpen": [
+"maatschappij",
+"geschiedenis"
+],
 "kort": "Een film over de gedwongen verhuizing van duizenden Navajo van hun land in Arizona. De film won een Oscar.",
 "kort_en": "A film about the forced relocation of thousands of Navajo from their land in Arizona. The film won an Oscar.",
 "beschrijving_en": "Maria Florio and Victoria Mudd show how a land dispute between the Hopi and the Navajo was used to clear land for mining. Navajo families talk about losing their homes and their way of life. Martin Sheen narrates.",
 "onderwerp_en": "The forced relocation of the Navajo",
-"taal_en": "English",
-"onderwerpen": [
-"maatschappij",
-"geschiedenis"
-]
+"taal_en": "English"
 },
 {
 "id": "0PFn6mw8AX0",
@@ -10541,14 +10541,14 @@
 "beschrijving": "Tijdens de dictatuur verdwenen tienduizenden Argentijnen. Hun moeders liepen elke week rondjes op het Plaza de Mayo, met witte hoofddoeken, om antwoord te eisen. Susana Blaustein Muñoz en Lourdes Portillo laten de moeders zelf aan het woord. De film werd genomineerd voor een Oscar.",
 "duur": 58,
 "taal": "Spaans en Engels",
+"onderwerpen": [
+"politiek"
+],
 "kort": "Moeders van verdwenen kinderen vertellen hoe ze in Buenos Aires de militaire junta trotseerden.",
 "kort_en": "Mothers of disappeared children tell how they defied the military junta in Buenos Aires.",
 "beschrijving_en": "During the dictatorship tens of thousands of Argentines disappeared. Their mothers walked in circles on the Plaza de Mayo every week, wearing white headscarves, to demand answers. Susana Blaustein Muñoz and Lourdes Portillo let the mothers speak for themselves. The film was nominated for an Oscar.",
 "onderwerp_en": "The Mothers of the Plaza de Mayo in Argentina",
-"taal_en": "Spanish and English",
-"onderwerpen": [
-"politiek"
-]
+"taal_en": "Spanish and English"
 },
 {
 "id": "L87Rk86d2X0",
@@ -10560,15 +10560,15 @@
 "beschrijving": "Japhet Asher zocht mannen op die door hun oorlogstrauma niet meer tussen mensen konden leven. Ze vertellen over wat ze in Vietnam meemaakten en waarom ze zich hebben teruggetrokken. De film werd gemaakt voor HBO. De film werd genomineerd voor een Oscar.",
 "duur": 53,
 "taal": "Engels",
+"onderwerpen": [
+"maatschappij",
+"geschiedenis"
+],
 "kort": "Een film over Amerikaanse Vietnamveteranen die zich jaren na de oorlog nog altijd in de bossen verstoppen voor de samenleving.",
 "kort_en": "A film about American Vietnam veterans who, years after the war, still hide from society in the woods.",
 "beschrijving_en": "Japhet Asher sought out men who, because of their war trauma, could no longer live among other people. They talk about what they went through in Vietnam and why they withdrew. The film was made for HBO. The film was nominated for an Oscar.",
 "onderwerp_en": "Vietnam veterans in the wilderness",
-"taal_en": "English",
-"onderwerpen": [
-"maatschappij",
-"geschiedenis"
-]
+"taal_en": "English"
 },
 {
 "id": "o3xXjLkxnPE",
@@ -10580,14 +10580,14 @@
 "beschrijving": "De Australische maker liet zien hoe de bevolking leefde onder repressie, met demonstraties, arrestaties en verdwijningen. Hij praat met activisten, families van slachtoffers en gewone Chilenen. Een deel van het materiaal werd in het geheim gedraaid. De film werd genomineerd voor een Oscar.",
 "duur": 57,
 "taal": "Engels en Spaans",
+"onderwerpen": [
+"politiek"
+],
 "kort": "David Bradbury filmde in Chili het verzet tegen de dictatuur van Pinochet, dertien jaar na de staatsgreep.",
 "kort_en": "David Bradbury filmed the resistance to Pinochet's dictatorship in Chile, thirteen years after the coup.",
 "beschrijving_en": "The Australian filmmaker showed how people lived under repression, with demonstrations, arrests and disappearances. He talks to activists, victims' families and ordinary Chileans. Some of the footage was shot in secret. The film was nominated for an Oscar.",
 "onderwerp_en": "Chile under Pinochet",
-"taal_en": "English and Spanish",
-"onderwerpen": [
-"politiek"
-]
+"taal_en": "English and Spanish"
 },
 {
 "id": "YPDowgxqqjA",
@@ -10599,14 +10599,14 @@
 "beschrijving": "Singer kwam in 1935 uit Polen naar New York en bleef in het Jiddisch schrijven. Amram Nowak volgt hem langs zijn vaste plekken en laat hem vertellen over zijn jeugd en zijn verhalen. Fragmenten uit zijn werk worden voorgelezen. De film werd genomineerd voor een Oscar. Deze upload is een opname van een tv-uitzending.",
 "duur": 56,
 "taal": "Engels",
+"onderwerpen": [
+"kunst"
+],
 "kort": "Een portret van de Jiddische schrijver en Nobelprijswinnaar Isaac Bashevis Singer en zijn leven in Amerika.",
 "kort_en": "A portrait of the Yiddish writer and Nobel laureate Isaac Bashevis Singer and his life in America.",
 "beschrijving_en": "Singer came to New York from Poland in 1935 and kept writing in Yiddish. Amram Nowak follows him to his familiar haunts and lets him talk about his youth and his stories. Passages from his work are read aloud. The film was nominated for an Oscar. This upload is a recording of a TV broadcast.",
 "onderwerp_en": "Writer Isaac Bashevis Singer",
-"taal_en": "English",
-"onderwerpen": [
-"kunst"
-]
+"taal_en": "English"
 },
 {
 "id": "jN96ktRFIuo",
@@ -10618,14 +10618,14 @@
 "beschrijving": "De film laat jongeren aan het woord die werden opgepakt en gemarteld, en artsen die hun verwondingen vastlegden. Ook Desmond Tutu komt aan het woord. Het filmen was gevaarlijk en verboden. De film werd genomineerd voor een Oscar. Hij staat op het kanaal van coregisseur Kevin Harris.",
 "duur": 53,
 "taal": "Engels",
+"onderwerpen": [
+"politiek"
+],
 "kort": "Sharon Sopher filmde in Zuid-Afrika tijdens de noodtoestand van 1985 het geweld tegen zwarte jongeren.",
 "kort_en": "Sharon Sopher filmed the violence against Black young people in South Africa during the 1985 state of emergency.",
 "beschrijving_en": "The film gives a voice to young people who were arrested and tortured, and to doctors who documented their injuries. Desmond Tutu also speaks. Filming was dangerous and forbidden. The film was nominated for an Oscar. It is on the channel of co-director Kevin Harris.",
 "onderwerp_en": "Apartheid in South Africa",
-"taal_en": "English",
-"onderwerpen": [
-"politiek"
-]
+"taal_en": "English"
 },
 {
 "id": "55vxhQSl8oc",
@@ -10637,15 +10637,15 @@
 "beschrijving": "Onder de leden waren Dorothy Parker, Robert Benchley en Harold Ross, de oprichter van The New Yorker. Aviva Slesin vertelt over hun scherpe grappen, hun feesten en hun invloed op de Amerikaanse cultuur. Ze gebruikt foto's, filmfragmenten en interviews met mensen die hen kenden.",
 "duur": 56,
 "taal": "Engels",
+"onderwerpen": [
+"kunst",
+"geschiedenis"
+],
 "kort": "Over de groep schrijvers en critici die in de jaren twintig dagelijks lunchten in het Algonquin Hotel in New York. De film won een Oscar.",
 "kort_en": "About the group of writers and critics who lunched daily at the Algonquin Hotel in New York in the 1920s. The film won an Oscar.",
 "beschrijving_en": "Its members included Dorothy Parker, Robert Benchley and Harold Ross, founder of The New Yorker. Aviva Slesin tells of their sharp wit, their parties and their influence on American culture. She uses photographs, film clips and interviews with people who knew them.",
 "onderwerp_en": "The Algonquin Round Table",
-"taal_en": "English",
-"onderwerpen": [
-"kunst",
-"geschiedenis"
-]
+"taal_en": "English"
 },
 {
 "id": "IVwzhGtzDuI",
@@ -10657,15 +10657,15 @@
 "beschrijving": "Robert Stone laat zien hoe de bewoners van Bikini werden overgehaald om te vertrekken en hoe de marine een vloot oude schepen opblies. Je ziet de propaganda van toen, naast de verhalen van een matroos die ziek werd door de straling. De beelden van de explosies zijn indrukwekkend. De film werd genomineerd voor een Oscar.",
 "duur": 56,
 "taal": "Engels",
+"onderwerpen": [
+"geschiedenis",
+"wetenschap"
+],
 "kort": "Een film over de Amerikaanse atoomproeven op het atol Bikini in 1946, gemaakt uit archiefbeelden.",
 "kort_en": "A film about the American atomic tests at Bikini Atoll in 1946, made from archive footage.",
 "beschrijving_en": "Robert Stone shows how the people of Bikini were persuaded to leave and how the navy blew up a fleet of old ships. You see the propaganda of the time, alongside the story of a sailor who fell ill from radiation. The footage of the explosions is striking. The film was nominated for an Oscar.",
 "onderwerp_en": "The atomic tests at Bikini",
-"taal_en": "English",
-"onderwerpen": [
-"geschiedenis",
-"wetenschap"
-]
+"taal_en": "English"
 },
 {
 "id": "TPsv-YKeTYQ",
@@ -10677,14 +10677,14 @@
 "beschrijving": "Naudé was lid van de geheime Afrikaner Broederbond, maar brak in de jaren zestig met zijn kerk en zijn volk. Hij werd verbannen en jarenlang onder huisarrest geplaatst. Robert Bilheimer laat hem zelf vertellen. De film werd genomineerd voor een Oscar.",
 "duur": 56,
 "taal": "Engels",
+"onderwerpen": [
+"politiek"
+],
 "kort": "Een portret van Beyers Naudé, een Afrikaner dominee die zich tegen de apartheid keerde.",
 "kort_en": "A portrait of Beyers Naudé, an Afrikaner minister who turned against apartheid.",
 "beschrijving_en": "Naudé was a member of the secret Afrikaner Broederbond, but broke with his church and his people in the 1960s. He was banned and kept under house arrest for years. Robert Bilheimer lets him tell his own story. The film was nominated for an Oscar.",
 "onderwerp_en": "Beyers Naudé",
-"taal_en": "English",
-"onderwerpen": [
-"politiek"
-]
+"taal_en": "English"
 },
 {
 "id": "-79qBpr2ZqE",
@@ -10696,14 +10696,14 @@
 "beschrijving": "Snyder en zijn groep CCNV voerden hongerstakingen en acties om de regering te dwingen een groot opvanggebouw op te knappen. Ginny Durrin volgt de strijd en de daklozen voor wie het allemaal gebeurt. De film werd genomineerd voor een Oscar.",
 "duur": 56,
 "taal": "Engels",
+"onderwerpen": [
+"maatschappij"
+],
 "kort": "Een film over activist Mitch Snyder en zijn strijd voor een opvang voor daklozen in Washington.",
 "kort_en": "A film about activist Mitch Snyder and his fight for a homeless shelter in Washington.",
 "beschrijving_en": "Snyder and his group CCNV staged hunger strikes and protests to force the government to renovate a large shelter building. Ginny Durrin follows the fight and the homeless people it is all for. The film was nominated for an Oscar.",
 "onderwerp_en": "Homeless people in Washington",
-"taal_en": "English",
-"onderwerpen": [
-"maatschappij"
-]
+"taal_en": "English"
 },
 {
 "id": "vnrxk-KmIq8",
@@ -10715,15 +10715,15 @@
 "beschrijving": "Chin vierde zijn vrijgezellenfeest toen een ruzie ontstond met twee mannen die hem voor een Japanner aanzagen en Japan de schuld gaven van de crisis in de auto-industrie. Christine Choy en Renee Tajima-Peña praten met zijn moeder, de daders en getuigen. De zaak werd een keerpunt voor de Aziatisch-Amerikaanse burgerrechtenbeweging. De film werd genomineerd voor een Oscar.",
 "duur": 84,
 "taal": "Engels",
+"onderwerpen": [
+"truecrime",
+"maatschappij"
+],
 "kort": "In 1982 wordt de Chinees-Amerikaanse Vincent Chin in Detroit doodgeslagen door twee autoarbeiders, die er met een boete vanaf komen.",
 "kort_en": "In 1982 Chinese-American Vincent Chin is beaten to death in Detroit by two autoworkers, who get off with a fine.",
 "beschrijving_en": "Chin was celebrating his bachelor party when a fight broke out with two men who took him for Japanese and blamed Japan for the crisis in the car industry. Christine Choy and Renee Tajima-Peña talk to his mother, the perpetrators and witnesses. The case became a turning point for the Asian-American civil rights movement. The film was nominated for an Oscar.",
 "onderwerp_en": "The killing of Vincent Chin",
-"taal_en": "English",
-"onderwerpen": [
-"truecrime",
-"maatschappij"
-]
+"taal_en": "English"
 },
 {
 "id": "qAT4-NDH8Xg",
@@ -10735,14 +10735,14 @@
 "beschrijving": "Rob Epstein en Jeffrey Friedman volgen nabestaanden die een lap stof maken voor iemand die ze verloren. Tussen de persoonlijke verhalen door laat de film zien hoe traag de overheid op de epidemie reageerde. Dustin Hoffman is de verteller.",
 "duur": 80,
 "taal": "Engels",
+"onderwerpen": [
+"maatschappij"
+],
 "kort": "Vijf verhalen over mensen die aan aids stierven, verteld aan de hand van de enorme herdenkingsquilt. De film won een Oscar.",
 "kort_en": "Five stories of people who died of AIDS, told through the vast memorial quilt. The film won an Oscar.",
 "beschrijving_en": "Rob Epstein and Jeffrey Friedman follow loved ones making a panel for someone they lost. Between the personal stories, the film shows how slowly the government responded to the epidemic. Dustin Hoffman narrates.",
 "onderwerp_en": "The AIDS Memorial Quilt",
-"taal_en": "English",
-"onderwerpen": [
-"maatschappij"
-]
+"taal_en": "English"
 },
 {
 "id": "hYShXHR39Ro",
@@ -10754,14 +10754,480 @@
 "beschrijving": "De makers van HBO's America Undercover volgen politieagenten die undercover dealers oppakken, en praten met verslaafden en hun families. Je ziet hoe snel de drug hele buurten ontwricht. De film werd genomineerd voor een Oscar.",
 "duur": 41,
 "taal": "Engels",
+"onderwerpen": [
+"maatschappij",
+"truecrime"
+],
 "kort": "Een film over de crack-epidemie in Palm Beach County, Florida, eind jaren tachtig.",
 "kort_en": "A film about the crack epidemic in Palm Beach County, Florida, in the late 1980s.",
 "beschrijving_en": "The makers of HBO's America Undercover follow police officers arresting dealers undercover, and talk to addicts and their families. You see how quickly the drug disrupts entire neighbourhoods. The film was nominated for an Oscar.",
 "onderwerp_en": "The crack epidemic in Florida",
+"taal_en": "English"
+},
+{
+"id": "ez9oGxyVNxA",
+"titel": "In the Shadow of the Stars",
+"jaar": 1991,
+"lijst": "docu",
+"genre": "kunst/mensen",
+"onderwerp": "Koorzangers van de San Francisco Opera",
+"beschrijving": "Allie Light en Irving Saraf volgen de zangers achter de schermen, tijdens repetities en thuis. Ze vertellen over hun liefde voor opera, hun teleurstellingen en de vraag of ze ooit nog vooraan zullen staan. Tussendoor zie je fragmenten uit voorstellingen. Het is een warm portret van mensen die net buiten de spotlights staan.",
+"duur": 92,
+"taal": "Engels",
+"kort": "Een film over de koorzangers van de San Francisco Opera, die dromen van een solocarrière. De film won een Oscar.",
+"kort_en": "A film about the chorus singers of the San Francisco Opera, who dream of a solo career. The film won an Oscar.",
+"beschrijving_en": "Allie Light and Irving Saraf follow the singers behind the scenes, in rehearsals and at home. They talk about their love of opera, their disappointments and whether they will ever stand at the front. In between you see excerpts from performances. It is a warm portrait of people just outside the spotlight.",
+"onderwerp_en": "Chorus singers of the San Francisco Opera",
+"taal_en": "English",
+"onderwerpen": [
+"kunst"
+]
+},
+{
+"id": "Ep3vF6qkWUI",
+"titel": "Death on the Job",
+"jaar": 1991,
+"lijst": "docu",
+"genre": "maatschappij",
+"onderwerp": "Dodelijke bedrijfsongevallen",
+"beschrijving": "Vince DiPersio en William Guttentag praten met nabestaanden, overlevenden en inspecteurs. Ze laten zien hoe veiligheidsregels worden genegeerd en hoe laag de boetes zijn. Het is een boze, directe film. De film werd genomineerd voor een Oscar.",
+"duur": 50,
+"taal": "Engels",
+"kort": "Een HBO-documentaire over Amerikaanse arbeiders die omkomen op hun werk, en de bedrijven die daar weinig voor hoeven te betalen.",
+"kort_en": "An HBO documentary about American workers killed on the job, and the companies that pay little for it.",
+"beschrijving_en": "Vince DiPersio and William Guttentag talk to bereaved families, survivors and inspectors. They show how safety rules are ignored and how low the fines are. It is an angry, direct film. The film was nominated for an Oscar.",
+"onderwerp_en": "Fatal workplace accidents",
+"taal_en": "English",
+"onderwerpen": [
+"maatschappij"
+]
+},
+{
+"id": "Zo6yVNWcGCo",
+"titel": "The Panama Deception",
+"jaar": 1992,
+"lijst": "docu",
+"genre": "politiek",
+"onderwerp": "De Amerikaanse inval in Panama",
+"beschrijving": "Barbara Trent stelt dat de inval niet alleen bedoeld was om generaal Noriega op te pakken, maar om controle te houden over het Panamakanaal. Ze laat beelden zien van verwoeste wijken en burgerslachtoffers, en vergelijkt die met de verslaggeving op de Amerikaanse televisie. Actrice Elizabeth Montgomery is de verteller.",
+"duur": 91,
+"taal": "Engels",
+"kort": "Een kritische film over de Amerikaanse inval in Panama in 1989 en wat de media daarover níet vertelden. De film won een Oscar.",
+"kort_en": "A critical film about the 1989 US invasion of Panama and what the media did not report. The film won an Oscar.",
+"beschrijving_en": "Barbara Trent argues that the invasion was not just about capturing General Noriega, but about keeping control of the Panama Canal. She shows footage of destroyed neighbourhoods and civilian casualties, and compares it with the coverage on American television. Actress Elizabeth Montgomery narrates.",
+"onderwerp_en": "The US invasion of Panama",
+"taal_en": "English",
+"onderwerpen": [
+"politiek"
+]
+},
+{
+"id": "bUhL9SqFRrw",
+"titel": "The Broadcast Tapes of Dr. Peter",
+"jaar": 1993,
+"lijst": "docu",
+"genre": "mensen/maatschappij",
+"onderwerp": "Een arts met aids",
+"beschrijving": "Dr. Peter, zoals hij bekend werd, maakte meer dan honderd korte uitzendingen voor de CBC in Vancouver. De film bundelt ze tot een portret van zijn laatste jaren, waarin hij steeds zieker en blind wordt, maar open en geestig blijft. De film werd genomineerd voor een Oscar. Deze upload komt van een Spaanstalig kanaal.",
+"duur": 47,
+"taal": "Engels",
+"kort": "De Canadese arts Peter Jepson-Young vertelde twee jaar lang wekelijks op televisie hoe het is om met aids te leven en te sterven.",
+"kort_en": "Canadian doctor Peter Jepson-Young spent two years telling TV viewers each week what it is like to live and die with AIDS.",
+"beschrijving_en": "Dr Peter, as he became known, made more than a hundred short broadcasts for the CBC in Vancouver. The film combines them into a portrait of his final years, in which he grows sicker and goes blind, but stays open and witty. The film was nominated for an Oscar. This upload comes from a Spanish-language channel.",
+"onderwerp_en": "A doctor with AIDS",
+"taal_en": "English",
+"onderwerpen": [
+"maatschappij"
+]
+},
+{
+"id": "0iiJbK4KcHM",
+"titel": "Freedom on My Mind",
+"jaar": 1994,
+"lijst": "docu",
+"genre": "geschiedenis/politiek",
+"onderwerp": "Kiezersregistratie in Mississippi",
+"beschrijving": "Connie Field en Marilyn Mulford praten met activisten die erbij waren, zwart en wit, onder wie Bob Moses. Ze vertellen over geweld, arrestaties en de moord op drie jonge activisten in de zomer van 1964. De film eindigt bij de strijd van de Mississippi Freedom Democratic Party. De film werd genomineerd voor een Oscar.",
+"duur": 104,
+"taal": "Engels",
+"kort": "Een film over de campagne van 1961 tot 1964 om zwarte kiezers in Mississippi te laten registreren, met grote risico's.",
+"kort_en": "A film about the 1961 to 1964 campaign to register Black voters in Mississippi, at great risk.",
+"beschrijving_en": "Connie Field and Marilyn Mulford talk to activists who were there, Black and white, including Bob Moses. They describe violence, arrests and the murder of three young activists in the summer of 1964. The film ends with the struggle of the Mississippi Freedom Democratic Party. The film was nominated for an Oscar.",
+"onderwerp_en": "Voter registration in Mississippi",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis",
+"politiek"
+]
+},
+{
+"id": "nRK1nL3TLfE",
+"titel": "The Battle Over Citizen Kane",
+"jaar": 1995,
+"lijst": "docu",
+"genre": "filmgeschiedenis",
+"onderwerp": "Orson Welles en William Randolph Hearst",
+"beschrijving": "Welles baseerde zijn hoofdpersoon deels op Hearst, die vervolgens alles deed om de film tegen te houden. Michael Epstein en Thomas Lennon vertellen de levens van beide mannen naast elkaar en laten zien hoeveel ze op elkaar leken. De film werd gemaakt voor de PBS-reeks American Experience. De film werd genomineerd voor een Oscar.",
+"duur": 113,
+"taal": "Engels",
+"kort": "Het verhaal van de strijd tussen Orson Welles en krantenmagnaat William Randolph Hearst over de film Citizen Kane.",
+"kort_en": "The story of the battle between Orson Welles and newspaper magnate William Randolph Hearst over the film Citizen Kane.",
+"beschrijving_en": "Welles based his main character partly on Hearst, who then did everything he could to stop the film. Michael Epstein and Thomas Lennon tell the lives of both men side by side and show how alike they were. The film was made for the PBS series American Experience. The film was nominated for an Oscar.",
+"onderwerp_en": "Orson Welles and William Randolph Hearst",
+"taal_en": "English",
+"onderwerpen": [
+"kunst"
+]
+},
+{
+"id": "ErAZZ6F_r9Y",
+"titel": "Fiddlefest",
+"jaar": 1995,
+"lijst": "muziek",
+"genre": "Klassiek/viool",
+"onderwerp": "Vioolles in East Harlem",
+"beschrijving": "Als de school bezuinigt, organiseert Guaspari een groot benefietconcert in Carnegie Hall, met Isaac Stern en Itzhak Perlman. Allan Miller en Walter Scheuer volgen de kinderen en hun lerares op weg naar dat concert. Het verhaal werd later verfilmd als Music of the Heart, met Meryl Streep. De film werd genomineerd voor een Oscar.",
+"duur": 78,
+"taal": "Engels",
+"kort": "Lerares Roberta Guaspari geeft vioolles aan kinderen in East Harlem, en vecht voor haar programma als de subsidie stopt.",
+"kort_en": "Teacher Roberta Guaspari teaches violin to children in East Harlem, and fights for her programme when the funding stops.",
+"beschrijving_en": "When the school cuts its budget, Guaspari organises a big benefit concert at Carnegie Hall, with Isaac Stern and Itzhak Perlman. Allan Miller and Walter Scheuer follow the children and their teacher on the way to that concert. The story was later made into the feature film Music of the Heart, starring Meryl Streep. The film was nominated for an Oscar.",
+"onderwerp_en": "Violin lessons in East Harlem",
+"taal_en": "English",
+"onderwerpen": [
+"muziek"
+],
+"muziekgenre": "wereld"
+},
+{
+"id": "oiisZm8xDTY",
+"titel": "Hank Aaron: Chasing the Dream",
+"jaar": 1995,
+"lijst": "docu",
+"genre": "sport/geschiedenis",
+"onderwerp": "Honkballer Hank Aaron",
+"beschrijving": "Mike Tollin vertelt Aarons leven, van zijn jeugd in Alabama via de Negro Leagues naar de top van het honkbal. Toen hij het record naderde, kreeg hij duizenden haatbrieven en doodsbedreigingen. Aaron vertelt zelf, naast spelers en journalisten. De film werd genomineerd voor een Oscar.",
+"duur": 95,
+"taal": "Engels",
+"kort": "Een portret van honkballer Hank Aaron, die in 1974 het homerunrecord van Babe Ruth brak en daarvoor met racisme werd overladen.",
+"kort_en": "A portrait of baseball player Hank Aaron, who broke Babe Ruth's home run record in 1974 and faced a flood of racism for it.",
+"beschrijving_en": "Mike Tollin tells Aaron's life, from his childhood in Alabama through the Negro Leagues to the top of baseball. As he approached the record, he received thousands of hate letters and death threats. Aaron speaks himself, alongside players and journalists. The film was nominated for an Oscar.",
+"onderwerp_en": "Baseball player Hank Aaron",
+"taal_en": "English",
+"onderwerpen": [
+"sport",
+"geschiedenis"
+]
+},
+{
+"id": "PdD_gSchkgE",
+"titel": "Suzanne Farrell: Elusive Muse",
+"jaar": 1996,
+"lijst": "docu",
+"genre": "kunst/mensen",
+"onderwerp": "Ballerina Suzanne Farrell",
+"beschrijving": "Farrell werd als tiener lid van het New York City Ballet en groeide uit tot Balanchines grote inspiratiebron. Hun bijzondere en ingewikkelde band leidde tot een breuk toen zij met een andere danser trouwde. Anne Belle en Deborah Dickson combineren interviews met prachtige archiefbeelden van haar dansen. De film werd genomineerd voor een Oscar.",
+"duur": 105,
+"taal": "Engels",
+"kort": "Een portret van ballerina Suzanne Farrell, de muze van choreograaf George Balanchine.",
+"kort_en": "A portrait of ballerina Suzanne Farrell, the muse of choreographer George Balanchine.",
+"beschrijving_en": "Farrell joined New York City Ballet as a teenager and became Balanchine's great source of inspiration. Their special and complicated bond led to a rift when she married another dancer. Anne Belle and Deborah Dickson combine interviews with beautiful archive footage of her dancing. The film was nominated for an Oscar.",
+"onderwerp_en": "Ballerina Suzanne Farrell",
+"taal_en": "English",
+"onderwerpen": [
+"kunst"
+]
+},
+{
+"id": "qGKU2_zOzcc",
+"titel": "The Long Way Home",
+"jaar": 1997,
+"lijst": "docu",
+"genre": "geschiedenis",
+"onderwerp": "Joodse vluchtelingen na de oorlog",
+"beschrijving": "Na 1945 zaten honderdduizenden overlevenden vast in kampen voor ontheemden, vaak opnieuw achter prikkeldraad. Mark Jonathan Harris laat zien hoe ze naar Palestina probeerden te komen en hoe de Britten dat tegenhielden. Overlevenden vertellen zelf, en Morgan Freeman is de verteller.",
+"duur": 120,
+"taal": "Engels",
+"kort": "Een film over de Joodse overlevenden van de Holocaust in de jaren tussen de bevrijding en de stichting van Israël. De film won een Oscar.",
+"kort_en": "A film about Jewish Holocaust survivors in the years between liberation and the founding of Israel. The film won an Oscar.",
+"beschrijving_en": "After 1945, hundreds of thousands of survivors were stuck in displaced persons camps, often behind barbed wire again. Mark Jonathan Harris shows how they tried to reach Palestine and how the British stopped them. Survivors tell their own stories, and Morgan Freeman narrates.",
+"onderwerp_en": "Jewish refugees after the war",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis"
+]
+},
+{
+"id": "K07lVisGJSw",
+"titel": "Dancemaker",
+"jaar": 1998,
+"lijst": "docu",
+"genre": "kunst",
+"onderwerp": "Choreograaf Paul Taylor",
+"beschrijving": "De film laat zien hoe Taylor het stuk Piazzolla Caldera opbouwt, van de eerste ideeën tot de première in New York. Daartussen gaat het gezelschap op tournee naar India en vertellen dansers over het zware leven in de moderne dans. Taylor zelf is charmant en soms streng. De film werd genomineerd voor een Oscar. Hij staat op het kanaal van Paul Taylor Dance.",
+"duur": 98,
+"taal": "Engels",
+"kort": "Matthew Diamond volgt choreograaf Paul Taylor en zijn dansgezelschap terwijl ze een nieuw stuk maken.",
+"kort_en": "Matthew Diamond follows choreographer Paul Taylor and his dance company as they create a new piece.",
+"beschrijving_en": "The film shows how Taylor builds the piece Piazzolla Caldera, from the first ideas to the premiere in New York. In between, the company tours India and dancers talk about the hard life of modern dance. Taylor himself is charming and sometimes stern. The film was nominated for an Oscar. It is on the Paul Taylor Dance channel.",
+"onderwerp_en": "Choreographer Paul Taylor",
+"taal_en": "English",
+"onderwerpen": [
+"kunst"
+]
+},
+{
+"id": "odx9NEHc17M",
+"titel": "The Farm: Angola, USA",
+"jaar": 1998,
+"lijst": "docu",
+"genre": "maatschappij/true crime",
+"onderwerp": "De Angola-gevangenis in Louisiana",
+"beschrijving": "De meeste gevangenen in Angola zitten levenslang en zullen er ook sterven. Liz Garbus, Jonathan Stack en gevangene Wilbert Rideau volgen een man die net binnenkomt, een stervende gevangene en mannen die op gratie hopen. Het is een stil, aangrijpend portret. De film werd genomineerd voor een Oscar.",
+"duur": 90,
+"taal": "Engels",
+"kort": "Een film over zes gevangenen in de zwaarbeveiligde Angola-gevangenis in Louisiana, een voormalige slavenplantage.",
+"kort_en": "A film about six inmates at Louisiana's maximum-security Angola prison, a former slave plantation.",
+"beschrijving_en": "Most prisoners at Angola are serving life and will die there. Liz Garbus, Jonathan Stack and inmate Wilbert Rideau follow a man just arriving, a dying prisoner and men hoping for a pardon. It is a quiet, moving portrait. The film was nominated for an Oscar.",
+"onderwerp_en": "Angola prison in Louisiana",
 "taal_en": "English",
 "onderwerpen": [
 "maatschappij",
 "truecrime"
+]
+},
+{
+"id": "tkZXQ9AVLk8",
+"titel": "On the Ropes",
+"jaar": 1999,
+"lijst": "docu",
+"genre": "sport/mensen",
+"onderwerp": "Jonge boksers in Brooklyn",
+"beschrijving": "Trainer Harry Keitt runt een bokszaal in Bedford-Stuyvesant en ziet het boksen als een uitweg voor jongeren. Nanette Burstein en Brett Morgen volgen onder anderen Tyrene Manson, die kans maakt op een titel maar in een rechtszaak verwikkeld raakt. De film werd genomineerd voor een Oscar.",
+"duur": 91,
+"taal": "Engels",
+"kort": "Drie jonge boksers uit Brooklyn en hun trainer proberen het te maken in de ring en daarbuiten.",
+"kort_en": "Three young boxers from Brooklyn and their coach try to make it in the ring and outside it.",
+"beschrijving_en": "Coach Harry Keitt runs a boxing gym in Bedford-Stuyvesant and sees boxing as a way out for young people. Nanette Burstein and Brett Morgen follow Tyrene Manson, among others, who has a shot at a title but becomes caught up in a court case. The film was nominated for an Oscar.",
+"onderwerp_en": "Young boxers in Brooklyn",
+"taal_en": "English",
+"onderwerpen": [
+"sport"
+]
+},
+{
+"id": "mXN0wNXM8O4",
+"titel": "Murder on a Sunday Morning",
+"jaar": 2001,
+"lijst": "docu",
+"genre": "true crime",
+"onderwerp": "De zaak Brenton Butler",
+"beschrijving": "In 2000 wordt de vijftienjarige Brenton Butler in Jacksonville opgepakt nadat de man van het slachtoffer hem aanwijst. Jean-Xavier de Lestrade, later de maker van The Staircase, volgt de rechtszaak van dichtbij. De advocaten tonen aan dat zijn bekentenis onder dwang was afgelegd. Het is spannend als een thriller.",
+"duur": 116,
+"taal": "Engels",
+"kort": "Een zwarte tiener in Florida wordt beschuldigd van de moord op een toerist, en zijn advocaten ontrafelen het politieonderzoek. De film won een Oscar.",
+"kort_en": "A Black teenager in Florida is accused of murdering a tourist, and his lawyers unravel the police investigation. The film won an Oscar.",
+"beschrijving_en": "In 2000, fifteen-year-old Brenton Butler is arrested in Jacksonville after the victim's husband identifies him. Jean-Xavier de Lestrade, later the maker of The Staircase, follows the trial up close. The lawyers show that his confession was coerced. It is as gripping as a thriller.",
+"onderwerp_en": "The Brenton Butler case",
+"taal_en": "English",
+"onderwerpen": [
+"truecrime"
+]
+},
+{
+"id": "szVg5p4tTNw",
+"titel": "Promises",
+"jaar": 2001,
+"lijst": "docu",
+"genre": "politiek/mensen",
+"onderwerp": "Israëlische en Palestijnse kinderen",
+"beschrijving": "B.Z. Goldberg, Justine Shapiro en Carlos Bolado praten met kinderen uit een vluchtelingenkamp, een kolonie en Jeruzalem. Ze wonen vlakbij elkaar, maar hebben elkaar nooit ontmoet. Goldberg brengt een paar van hen samen, wat tot verrassend openhartige momenten leidt. De film werd genomineerd voor een Oscar.",
+"duur": 102,
+"taal": "Hebreeuws, Arabisch en Engels",
+"kort": "Zeven kinderen uit Jeruzalem en omgeving, Israëlisch en Palestijns, vertellen hoe zij het conflict zien.",
+"kort_en": "Seven children from in and around Jerusalem, Israeli and Palestinian, talk about how they see the conflict.",
+"beschrijving_en": "B.Z. Goldberg, Justine Shapiro and Carlos Bolado talk to children from a refugee camp, a settlement and Jerusalem. They live close to each other but have never met. Goldberg brings a few of them together, which leads to surprisingly open moments. The film was nominated for an Oscar.",
+"onderwerp_en": "Israeli and Palestinian children",
+"taal_en": "Hebrew, Arabic and English",
+"onderwerpen": [
+"politiek"
+]
+},
+{
+"id": "FFaDB7zx4pI",
+"titel": "Prisoner of Paradise",
+"jaar": 2002,
+"lijst": "docu",
+"genre": "geschiedenis/filmgeschiedenis",
+"onderwerp": "Kurt Gerron",
+"beschrijving": "Gerron was een ster in Berlijn en zong in De Driestuiveropera. Hij vluchtte naar Nederland, maar werd via Westerbork naar Theresienstadt gedeporteerd. Daar moest hij een film maken die het kamp als paradijs liet zien, waarna hij in Auschwitz werd vermoord. Malcolm Clarke en Stuart Sender gebruiken veel zeldzaam archiefmateriaal. De film werd genomineerd voor een Oscar.",
+"duur": 96,
+"taal": "Engels",
+"kort": "Het verhaal van de Duits-Joodse acteur Kurt Gerron, die in Theresienstadt werd gedwongen een propagandafilm voor de nazi's te maken.",
+"kort_en": "The story of German-Jewish actor Kurt Gerron, who was forced to make a propaganda film for the Nazis in Theresienstadt.",
+"beschrijving_en": "Gerron was a star in Berlin and sang in The Threepenny Opera. He fled to the Netherlands but was deported via Westerbork to Theresienstadt. There he was made to shoot a film presenting the camp as a paradise, after which he was murdered in Auschwitz. Malcolm Clarke and Stuart Sender use a lot of rare archive material. The film was nominated for an Oscar.",
+"onderwerp_en": "Kurt Gerron",
+"taal_en": "English",
+"onderwerpen": [
+"geschiedenis",
+"kunst"
+]
+},
+{
+"id": "cZi_q9fwQfg",
+"titel": "Street Fight",
+"jaar": 2005,
+"lijst": "docu",
+"genre": "politiek",
+"onderwerp": "Cory Booker en de verkiezingen in Newark",
+"beschrijving": "Booker neemt het op tegen Sharpe James, die al zestien jaar burgemeester is. De campagne wordt keihard: Curry's camera wordt in beslag genomen, posters verdwijnen en ambtenaren worden onder druk gezet. Het is een levendig beeld van politiek op lokaal niveau. De film werd genomineerd voor een Oscar. Hij staat op het kanaal van de maker.",
+"duur": 82,
+"taal": "Engels",
+"kort": "Marshall Curry volgt de jonge Cory Booker in zijn campagne tegen de machtige burgemeester van Newark in 2002.",
+"kort_en": "Marshall Curry follows the young Cory Booker in his 2002 campaign against Newark's powerful mayor.",
+"beschrijving_en": "Booker takes on Sharpe James, who has been mayor for sixteen years. The campaign turns brutal: Curry's camera is seized, posters disappear and city workers are pressured. It is a vivid picture of local politics. The film was nominated for an Oscar. It is on the filmmaker's own channel.",
+"onderwerp_en": "Cory Booker and the Newark election",
+"taal_en": "English",
+"onderwerpen": [
+"politiek"
+]
+},
+{
+"id": "_d-qJXjPQBE",
+"titel": "Taxi to the Dark Side",
+"jaar": 2007,
+"lijst": "docu",
+"genre": "politiek/oorlog",
+"onderwerp": "Marteling door het Amerikaanse leger",
+"beschrijving": "In 2002 stierf taxichauffeur Dilawar na vijf dagen in de Bagram-basis, na mishandeling door Amerikaanse soldaten. Gibney volgt het spoor van Bagram naar Abu Ghraib en Guantánamo, en naar de juristen en politici in Washington die zulke methodes goedkeurden. Hij praat ook met de soldaten zelf.",
+"duur": 106,
+"taal": "Engels",
+"kort": "Alex Gibney onderzoekt de dood van een Afghaanse taxichauffeur in een Amerikaanse gevangenis en de martelpraktijken in de oorlog tegen terreur. De film won een Oscar.",
+"kort_en": "Alex Gibney investigates the death of an Afghan taxi driver in a US prison and the torture practices of the war on terror. The film won an Oscar.",
+"beschrijving_en": "In 2002 taxi driver Dilawar died after five days at Bagram air base, following abuse by American soldiers. Gibney follows the trail from Bagram to Abu Ghraib and Guantánamo, and to the lawyers and politicians in Washington who approved such methods. He also talks to the soldiers themselves.",
+"onderwerp_en": "Torture by the US military",
+"taal_en": "English",
+"onderwerpen": [
+"politiek",
+"geschiedenis"
+]
+},
+{
+"id": "0y3k72wOlVQ",
+"titel": "War/Dance",
+"jaar": 2007,
+"lijst": "docu",
+"genre": "mensen/muziek",
+"onderwerp": "Kinderen in een vluchtelingenkamp in Oeganda",
+"beschrijving": "De school in Patongo doet voor het eerst mee aan de grote muziek- en danswedstrijd in Kampala. Sean Fine en Andrea Nix Fine volgen drie kinderen die hun ouders verloren in de oorlog met het Verzetsleger van de Heer. Ze vertellen wat ze meemaakten, en de muziek geeft hun iets om trots op te zijn. De film werd genomineerd voor een Oscar.",
+"duur": 106,
+"taal": "Acholi en Engels",
+"kort": "Kinderen uit een vluchtelingenkamp in Noord-Oeganda doen mee aan een nationale muziekwedstrijd.",
+"kort_en": "Children from a refugee camp in northern Uganda take part in a national music competition.",
+"beschrijving_en": "The school in Patongo competes for the first time in the big music and dance competition in Kampala. Sean Fine and Andrea Nix Fine follow three children who lost their parents in the war with the Lord's Resistance Army. They describe what they went through, and the music gives them something to be proud of. The film was nominated for an Oscar.",
+"onderwerp_en": "Children in a refugee camp in Uganda",
+"taal_en": "Acholi and English",
+"onderwerpen": [
+"muziek"
+],
+"muziekgenre": "rock"
+},
+{
+"id": "lBHgZ9V7sm4",
+"titel": "Which Way Home",
+"jaar": 2009,
+"lijst": "docu",
+"genre": "maatschappij",
+"onderwerp": "Kindmigranten op weg naar de VS",
+"beschrijving": "Onder anderen de negenjarige Olga en Freddy uit Honduras en de straatjongen Kevin hopen in Amerika familie te vinden of werk. Onderweg dreigen ongelukken, overvallen en arrestaties. Cammisa laat ook de ouders zien die achterblijven of hun kind kwijtraken. De film werd genomineerd voor een Oscar.",
+"duur": 83,
+"taal": "Spaans en Engels",
+"kort": "Rebecca Cammisa volgt kinderen uit Midden-Amerika die zonder ouders op goederentreinen door Mexico naar de Verenigde Staten reizen.",
+"kort_en": "Rebecca Cammisa follows Central American children travelling without their parents on freight trains through Mexico to the United States.",
+"beschrijving_en": "Nine-year-olds Olga and Freddy from Honduras and street kid Kevin, among others, hope to find family or work in America. Along the way they face accidents, robberies and arrests. Cammisa also shows parents who stay behind or lose their child. The film was nominated for an Oscar.",
+"onderwerp_en": "Child migrants on their way to the US",
+"taal_en": "Spanish and English",
+"onderwerpen": [
+"maatschappij"
+]
+},
+{
+"id": "qwQoi0DoOKM",
+"titel": "If a Tree Falls: A Story of the Earth Liberation Front",
+"jaar": 2011,
+"lijst": "docu",
+"genre": "politiek/natuur",
+"onderwerp": "Het Earth Liberation Front",
+"beschrijving": "Marshall Curry en Sam Cullman vertellen het verhaal van Daniel McGowan, die betrokken was bij aanslagen op houtbedrijven. Ze laten zien hoe hij radicaliseerde, hoe de politie de groep oprolde en waarom de overheid hem als terrorist wilde berechten. Ook slachtoffers en agenten komen aan het woord. De film werd genomineerd voor een Oscar. Hij staat op het kanaal van de maker.",
+"duur": 86,
+"taal": "Engels",
+"kort": "Een milieuactivist riskeert levenslang voor brandstichtingen door het radicale Earth Liberation Front.",
+"kort_en": "An environmental activist faces life in prison for arson attacks by the radical Earth Liberation Front.",
+"beschrijving_en": "Marshall Curry and Sam Cullman tell the story of Daniel McGowan, who was involved in attacks on timber companies. They show how he radicalised, how the police rolled up the group and why the government wanted to try him as a terrorist. Victims and police officers also speak. The film was nominated for an Oscar. It is on the filmmaker's own channel.",
+"onderwerp_en": "The Earth Liberation Front",
+"taal_en": "English",
+"onderwerpen": [
+"politiek",
+"natuur"
+]
+},
+{
+"id": "U_oL5eJ2AW8",
+"titel": "Paradise Lost 3: Purgatory",
+"jaar": 2011,
+"lijst": "docu",
+"genre": "true crime",
+"onderwerp": "De West Memphis Three",
+"beschrijving": "Joe Berlinger en Bruce Sinofsky volgden de zaak achttien jaar lang. In dit deel komt nieuw DNA-bewijs boven en groeit de publieke steun voor Damien Echols, Jason Baldwin en Jessie Misskelley. In 2011 komen ze vrij via een ongewone juridische deal. De film werd genomineerd voor een Oscar.",
+"duur": 121,
+"taal": "Engels",
+"kort": "Het slot van de Paradise Lost-trilogie over drie tieners die in 1994 onterecht werden veroordeeld voor een kindermoord.",
+"kort_en": "The final part of the Paradise Lost trilogy about three teenagers wrongly convicted of child murder in 1994.",
+"beschrijving_en": "Joe Berlinger and Bruce Sinofsky followed the case for eighteen years. In this part, new DNA evidence emerges and public support grows for Damien Echols, Jason Baldwin and Jessie Misskelley. In 2011 they are released through an unusual legal deal. The film was nominated for an Oscar.",
+"onderwerp_en": "The West Memphis Three",
+"taal_en": "English",
+"onderwerpen": [
+"truecrime"
+]
+},
+{
+"id": "hdmm4m3ft3Y",
+"titel": "Strong Island",
+"jaar": 2017,
+"lijst": "docu",
+"genre": "true crime/familie",
+"onderwerp": "De dood van William Ford",
+"beschrijving": "William was 24 toen hij in Long Island werd neergeschoten door een witte automonteur. Een jury besloot de schutter niet aan te klagen. Ford praat met zijn moeder, zus en vrienden van William, en richt zich soms recht in de camera. Het is een persoonlijke film over rouw en racisme. De film werd genomineerd voor een Oscar. Hij staat op het officiële kanaal van Netflix.",
+"duur": 108,
+"taal": "Engels",
+"kort": "Filmmaker Yance Ford onderzoekt de dood van zijn broer William, die in 1992 werd doodgeschoten en wiens dader nooit werd vervolgd.",
+"kort_en": "Filmmaker Yance Ford investigates the death of his brother William, who was shot dead in 1992 and whose killer was never prosecuted.",
+"beschrijving_en": "William was 24 when he was shot by a white car mechanic on Long Island. A grand jury decided not to indict the shooter. Ford talks to his mother, sister and William's friends, and at times speaks straight into the camera. It is a personal film about grief and racism. The film was nominated for an Oscar. It is on Netflix's official channel.",
+"onderwerp_en": "The death of William Ford",
+"taal_en": "English",
+"onderwerpen": [
+"truecrime",
+"mensen"
+]
+},
+{
+"id": "x9A2rjZrd8E",
+"titel": "Porcelain War",
+"jaar": 2024,
+"lijst": "docu",
+"genre": "oorlog/kunst",
+"onderwerp": "Kunstenaars in de oorlog in Oekraïne",
+"beschrijving": "Slava Leontyev en Anya Stasenko maken in Charkiv kleine porseleinen dieren, terwijl Slava ook soldaten traint. Hun vriend Andrey filmt het allemaal. De film wisselt beelden van het front af met hun werk en animaties gebaseerd op de beeldjes. Hij won de juryprijs op Sundance. De film werd genomineerd voor een Oscar.",
+"duur": 87,
+"taal": "Oekraïens en Engels",
+"kort": "Drie Oekraïense kunstenaars weigeren te vluchten voor de Russische inval en maken porseleinen beeldjes terwijl ze ook vechten.",
+"kort_en": "Three Ukrainian artists refuse to flee the Russian invasion and make porcelain figurines while also fighting.",
+"beschrijving_en": "Slava Leontyev and Anya Stasenko make small porcelain animals in Kharkiv, while Slava also trains soldiers. Their friend Andrey films it all. The film alternates footage from the front with their work and animations based on the figurines. It won the jury prize at Sundance. The film was nominated for an Oscar.",
+"onderwerp_en": "Artists in the war in Ukraine",
+"taal_en": "Ukrainian and English",
+"onderwerpen": [
+"geschiedenis",
+"kunst"
 ]
 }
 ]
